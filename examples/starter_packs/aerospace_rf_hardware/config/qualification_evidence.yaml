@@ -1,0 +1,75 @@
+# Synthetic qualification evidence catalog for Aerospace, RF & Hardware Systems.
+
+schema_version: "1"
+
+capabilities:
+  - id: radar_phased_array
+    display_name: Radar algorithms and AESA phased-array modeling
+    evidence_state: evidence_found
+    match_terms:
+      - radar
+      - aesa
+      - phased array
+      - beam steering
+      - array calibration
+      - detection
+      - tracking
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — radar performance-analysis tooling, AESA beam steering, and array calibration."
+    cautions:
+      - Replace synthetic starter anchors with your own verified engineering history.
+
+  - id: rf_sdr_systems
+    display_name: RF systems, SDR receivers, and HFSS analysis
+    evidence_state: evidence_found
+    match_terms:
+      - rf
+      - sdr
+      - software-defined radio
+      - receiver architecture
+      - hfss
+      - satcom
+      - link budget
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — RF/SDR receiver concepts, HFSS output interpretation, and SATCOM link budgets."
+    cautions:
+      - Keep all external descriptions public-safe and verified.
+
+  - id: systems_mbse
+    display_name: End-to-end systems engineering and MBSE
+    evidence_state: evidence_found
+    match_terms:
+      - systems engineering
+      - system architecture
+      - mbse
+      - sysml
+      - verification
+      - integration
+    evidence_anchors:
+      - "MASTER_RESUME: Systems Engineering — requirements, interfaces, MBSE/SysML, and verification planning."
+    cautions:
+      - Confirm required modeling tool versions before applying.
+
+  - id: clearance_status
+    display_name: Clearance eligibility or status
+    evidence_state: verification_required
+    match_terms:
+      - security clearance
+      - secret clearance
+      - top secret
+      - ts/sci
+    evidence_anchors:
+      - "PROFILE: Confirm exact clearance eligibility manually; never infer from a template."
+    cautions:
+      - Always verify exact clearance requirements in person.
+
+  - id: quantified_experience
+    display_name: Quantified years in requested scope
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "PROFILE: Confirm your actual years of experience in each requested aerospace or RF discipline."
+    cautions:
+      - Overall career duration does not prove the requested years in one specific tool or domain.

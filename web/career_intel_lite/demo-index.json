@@ -1,0 +1,209 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-06-15T00:00:00Z",
+  "source_mode": "synthetic_demo",
+  "posting_count": 10,
+  "postings": [
+    {
+      "posting_id": "pub-demo-sw-001",
+      "company": "Cedar Cloud Systems",
+      "pack_id": "fintech_saas",
+      "provider": "greenhouse",
+      "title": "Staff Platform Engineer (Python & Distributed Systems)",
+      "location": "Remote (US)",
+      "work_model": "remote",
+      "compensation_text": "$215,000 - $250,000 annual salary plus equity",
+      "canonical_url": "https://careers.example.com/cedar-cloud/jobs/sw-001",
+      "posted_at": "2026-06-10T00:00:00Z",
+      "short_excerpt": "Lead Python, Go, PostgreSQL, Kubernetes, and distributed systems architecture with clear SLOs and zero-downtime data pipelines.",
+      "industry_tags": [
+        "cloud",
+        "distributed-systems",
+        "saas"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "remote_first"
+    },
+    {
+      "posting_id": "pub-demo-sw-002",
+      "company": "Harbor Ledger",
+      "pack_id": "fintech_saas",
+      "provider": "ashby",
+      "title": "Senior Data Platform Engineer",
+      "location": "Austin, TX",
+      "work_model": "hybrid",
+      "compensation_text": "$190,000 - $220,000",
+      "canonical_url": "https://careers.example.com/harbor-ledger/jobs/sw-002",
+      "posted_at": "2026-06-08T00:00:00Z",
+      "short_excerpt": "Build Kafka streaming ingestion, SQL data models, dbt transformations, and Python reliability tooling.",
+      "industry_tags": [
+        "fintech",
+        "data-platform",
+        "sql"
+      ],
+      "size_band": "growth",
+      "remote_posture": "hybrid"
+    },
+    {
+      "posting_id": "pub-demo-aero-001",
+      "company": "Apex Sensor Systems",
+      "pack_id": "aerospace_defense",
+      "provider": "greenhouse",
+      "title": "Principal Radar & Phased-Array Systems Engineer",
+      "location": "Reston, VA",
+      "work_model": "hybrid",
+      "compensation_text": "$225,000 - $265,000",
+      "canonical_url": "https://careers.example.com/apex-sensor/jobs/aero-001",
+      "posted_at": "2026-06-12T00:00:00Z",
+      "short_excerpt": "Lead AESA phased-array modeling, radar detection/tracking algorithms, RF receiver architecture, MATLAB, and Python simulation analysis.",
+      "industry_tags": [
+        "aerospace",
+        "radar",
+        "rf",
+        "systems-engineering"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid"
+    },
+    {
+      "posting_id": "pub-demo-aero-002",
+      "company": "Meridian Space Labs",
+      "pack_id": "aerospace_defense",
+      "provider": "lever",
+      "title": "Staff SATCOM & Ground Systems Architect",
+      "location": "Remote (US)",
+      "work_model": "remote",
+      "compensation_text": "$210,000 - $245,000",
+      "canonical_url": "https://careers.example.com/meridian-space/jobs/aero-002",
+      "posted_at": "2026-06-06T00:00:00Z",
+      "short_excerpt": "Design LEO tracking-layer ground mission processing, MBSE/SysML baselines, link-budget trade studies, and MATLAB/Python prototypes.",
+      "industry_tags": [
+        "space",
+        "satcom",
+        "mbse"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "remote_first"
+    },
+    {
+      "posting_id": "pub-demo-clim-001",
+      "company": "Solstice Grid Systems",
+      "pack_id": "climate_energy",
+      "provider": "greenhouse",
+      "title": "Principal Grid Telemetry & Forecasting Engineer",
+      "location": "Remote (US)",
+      "work_model": "remote",
+      "compensation_text": "$195,000 - $230,000",
+      "canonical_url": "https://careers.example.com/solstice-grid/jobs/clim-001",
+      "posted_at": "2026-06-09T00:00:00Z",
+      "short_excerpt": "Architect Python time-series pipelines, Kubernetes telemetry services, and real-time grid optimization models.",
+      "industry_tags": [
+        "climate",
+        "energy",
+        "python",
+        "data-platform"
+      ],
+      "size_band": "growth",
+      "remote_posture": "remote_first"
+    },
+    {
+      "posting_id": "pub-demo-health-001",
+      "company": "Meadowbrook Health Tech",
+      "pack_id": "healthtech",
+      "provider": "ashby",
+      "title": "Clinical Operations & Quality Improvement Lead",
+      "location": "Boston, MA",
+      "work_model": "hybrid",
+      "compensation_text": "$145,000 - $175,000",
+      "canonical_url": "https://careers.example.com/meadowbrook/jobs/health-001",
+      "posted_at": "2026-06-11T00:00:00Z",
+      "short_excerpt": "Lead clinical workflow design, EHR integration, patient safety audits, and quality metrics across outpatient clinics.",
+      "industry_tags": [
+        "healthtech",
+        "clinical-operations",
+        "quality"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid"
+    },
+    {
+      "posting_id": "pub-demo-ops-001",
+      "company": "Northstar Logistics Co",
+      "pack_id": "fintech_saas",
+      "provider": "lever",
+      "title": "Director of Business Operations & Strategy",
+      "location": "Remote (US)",
+      "work_model": "remote",
+      "compensation_text": "$170,000 - $205,000 plus annual bonus",
+      "canonical_url": "https://careers.example.com/northstar-ops/jobs/ops-001",
+      "posted_at": "2026-06-07T00:00:00Z",
+      "short_excerpt": "Own annual operating planning, vendor governance, KPI dashboards, and cross-functional program execution.",
+      "industry_tags": [
+        "operations",
+        "strategy",
+        "program-management"
+      ],
+      "size_band": "growth",
+      "remote_posture": "remote_first"
+    },
+    {
+      "posting_id": "pub-demo-rob-001",
+      "company": "Redwood Autonomy",
+      "pack_id": "robotics_autonomy",
+      "provider": "greenhouse",
+      "title": "Staff Perception & Sensor Fusion Engineer",
+      "location": "Seattle, WA",
+      "work_model": "onsite",
+      "compensation_text": "",
+      "canonical_url": "https://careers.example.com/redwood-autonomy/jobs/rob-001",
+      "posted_at": "2026-06-05T00:00:00Z",
+      "short_excerpt": "Develop C++ and Python sensor fusion, radar/lidar tracking filters, and simulation validation harnesses. Compensation not posted.",
+      "industry_tags": [
+        "robotics",
+        "autonomy",
+        "sensor-fusion"
+      ],
+      "size_band": "startup",
+      "remote_posture": "onsite"
+    },
+    {
+      "posting_id": "pub-demo-consult-001",
+      "company": "Summit Advisory Partners",
+      "pack_id": "aerospace_defense",
+      "provider": "lever",
+      "title": "Principal Systems Architecture Advisor (Contract)",
+      "location": "Remote (US)",
+      "work_model": "remote",
+      "compensation_text": "$145 - $180/hr",
+      "canonical_url": "https://careers.example.com/summit-advisory/jobs/con-001",
+      "posted_at": "2026-06-13T00:00:00Z",
+      "short_excerpt": "Independent consulting engagement supporting RF/radar architecture reviews, proposal technical volumes, and systems engineering trade studies.",
+      "industry_tags": [
+        "consulting",
+        "systems-engineering",
+        "aerospace"
+      ],
+      "size_band": "small",
+      "remote_posture": "remote_first"
+    },
+    {
+      "posting_id": "pub-demo-evergreen-001",
+      "company": "Cascade Enterprise Corp",
+      "pack_id": "fintech_saas",
+      "provider": "greenhouse",
+      "title": "General Application — Future Engineering Pipeline",
+      "location": "New York, NY",
+      "work_model": "onsite",
+      "compensation_text": "$120,000 - $150,000",
+      "canonical_url": "https://careers.example.com/cascade/jobs/evg-001",
+      "posted_at": "2025-11-15T00:00:00Z",
+      "short_excerpt": "Evergreen requisition for building a candidate pipeline for future opportunities. Relocation required; 24/7 primary on-call rotation.",
+      "industry_tags": [
+        "enterprise",
+        "general-application"
+      ],
+      "size_band": "enterprise",
+      "remote_posture": "onsite"
+    }
+  ]
+}

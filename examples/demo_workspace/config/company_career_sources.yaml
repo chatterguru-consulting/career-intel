@@ -1,0 +1,56 @@
+schema_version: "1"
+
+companies:
+  - canonical_company_name: Apex Sensor Systems
+    aliases: [Apex Sensors]
+    official_careers_url: https://careers.apex-sensors.example/jobs
+    careers_domain: careers.apex-sensors.example
+    discovery_provider: greenhouse
+    application_ats_provider: greenhouse
+    provider_evidence_url: https://job-boards.greenhouse.io/apexsensorsdemo
+    discovery_mode: structured_api
+    source_identifier: apexsensorsdemo
+    source_policy_status: approved_structured_public
+    source_policy_notes: Fictional demo entry for offline UI and coverage testing.
+    source_policy_reviewed_at: 2026-07-15
+    priority: critical
+    enabled: true
+    location_filters: [Remote, Oakridge, Lakeview]
+    domain_filters: [radar, RF, AESA, systems engineering]
+    notes: Fictional demo company.
+
+  - canonical_company_name: Meridian Space Labs
+    aliases: [Meridian Space]
+    official_careers_url: https://careers.meridian-space.example/openings
+    careers_domain: careers.meridian-space.example
+    discovery_provider: lever
+    application_ats_provider: lever
+    provider_evidence_url: https://jobs.lever.co/meridianspacedemo
+    discovery_mode: structured_api
+    source_identifier: meridianspacedemo
+    source_policy_status: approved_structured_public
+    source_policy_notes: Fictional demo entry for offline UI and coverage testing.
+    source_policy_reviewed_at: 2026-07-15
+    priority: high
+    enabled: true
+    location_filters: [Remote, Metro Center]
+    domain_filters: [SATCOM, SDA, LEO, signal processing]
+    notes: Fictional demo company.
+
+  - canonical_company_name: Northstar Avionics
+    aliases: [Northstar]
+    official_careers_url: https://careers.northstar-avionics.example/
+    careers_domain: careers.northstar-avionics.example
+    discovery_provider: unknown
+    application_ats_provider: unknown
+    provider_evidence_url: ""
+    discovery_mode: public_career_page
+    source_identifier: ""
+    source_policy_status: needs_review
+    source_policy_notes: Fictional demo entry demonstrating needs-review status.
+    source_policy_reviewed_at: 2026-07-10
+    priority: medium
+    enabled: true
+    location_filters: [Riverdale, Remote]
+    domain_filters: [avionics, RF, MBSE]
+    notes: Fictional demo company.

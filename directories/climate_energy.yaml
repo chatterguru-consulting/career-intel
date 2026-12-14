@@ -1,0 +1,78 @@
+schema_version: "1"
+pack_id: climate_energy
+display_name: Climate Tech, Grid & Clean Energy
+description: Next-generation geothermal, long-duration grid storage, fusion energy, battery recycling, and smart electrification builders.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: Fervo Energy
+    aliases: [Fervo]
+    official_careers_url: https://fervoenergy.com/careers/
+    mission_summary: Enhanced geothermal power plants providing 24/7 carbon-free baseload electricity using horizontal drilling and fiber-optic sensing.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [Houston TX, Golden CO, Salt Lake City UT]
+    industry_tags: [geothermal, clean energy, subsurface engineering, power systems]
+    discovery_provider: greenhouse
+    source_identifier: fervoenergy
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Form Energy
+    aliases: []
+    official_careers_url: https://formenergy.com/careers/
+    mission_summary: Multi-day iron-air battery storage systems engineered to enable a reliable, year-round renewable electric grid.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [Somerville MA, Berkeley CA, Weirton WV]
+    industry_tags: [grid storage, electrochemistry, hardware, energy systems, manufacturing]
+    discovery_provider: ashby
+    source_identifier: formenergy
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Commonwealth Fusion Systems
+    aliases: [CFS]
+    official_careers_url: https://cfs.energy/careers/
+    mission_summary: High-temperature superconducting magnets and compact tokamak fusion power plants aimed at commercial clean fusion energy.
+    size_band: growth
+    remote_posture: onsite_primary
+    hub_metros: [Devens MA, Boston MA]
+    industry_tags: [fusion energy, superconducting magnets, plasma physics, hardware, systems engineering]
+    discovery_provider: lever
+    source_identifier: cfsenergy
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Redwood Materials
+    aliases: []
+    official_careers_url: https://www.redwoodmaterials.com/join/
+    mission_summary: Domestic circular battery supply chain recycling lithium-ion batteries into battery-grade anode and cathode materials.
+    size_band: growth
+    remote_posture: onsite_primary
+    hub_metros: [Carson City NV, Reno NV, Charleston SC, San Francisco CA]
+    industry_tags: [battery recycling, materials science, chemical engineering, supply chain, manufacturing]
+    discovery_provider: greenhouse
+    source_identifier: redwoodmaterials
+    verification_status: catalog_seeded
+
+  - canonical_company_name: SPAN
+    aliases: [Span.IO]
+    official_careers_url: https://www.span.io/careers
+    mission_summary: Smart residential electrical panels and home electrification controls for solar, EV charging, and battery backup.
+    size_band: startup
+    remote_posture: hybrid
+    hub_metros: [San Francisco CA, Remote US]
+    industry_tags: [electrification, embedded firmware, IoT, power electronics, climate tech]
+    discovery_provider: ashby
+    source_identifier: span
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Crusoe
+    aliases: [Crusoe Energy]
+    official_careers_url: https://www.crusoe.ai/careers
+    mission_summary: Climate-aligned AI cloud infrastructure powered by stranded clean energy, geothermal, and flare-gas mitigation.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [Denver CO, San Francisco CA, Austin TX, Remote US]
+    industry_tags: [clean energy, cloud infrastructure, data centers, power engineering]
+    discovery_provider: ashby
+    source_identifier: crusoe
+    verification_status: catalog_seeded

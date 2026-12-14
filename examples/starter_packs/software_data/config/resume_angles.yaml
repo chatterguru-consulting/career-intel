@@ -1,0 +1,28 @@
+# Synthetic resume tailoring angles for Software & Data Engineering.
+
+angles:
+  staff_backend_systems:
+    display_name: Staff Backend & Distributed Systems
+    opportunity_keywords: [distributed systems, backend, Python, Go, microservices, API, reliability, staff, principal, architecture]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Staff Software Engineer | Distributed Backend Systems | Python, Go & Cloud Reliability
+    opening_summary: Staff software engineer experienced in high-throughput Python and Go backend services, resilient API architectures, cloud observability, and cross-team technical mentorship.
+    capability_themes: [distributed backend services, API and service reliability, cloud infrastructure and observability, staff technical leadership]
+    evidence_anchors: [Cedar Cloud Systems backend architecture leadership, Barton Creek Data streaming services]
+    evidence_keywords: [Python, Go, distributed systems, API, Kubernetes, observability, Cedar Cloud Systems, Barton Creek Data]
+    areas_to_deemphasize: [unrelated front-end design claims, unverified people-management titles]
+    weak_evidence_notes: [Replace starter examples with your own verified engineering accomplishments.]
+
+  data_platform_architecture:
+    display_name: Data Platform & Pipeline Architecture
+    opportunity_keywords: [data platform, Kafka, streaming, ETL, SQL, PostgreSQL, warehouse, analytics, pipeline, data engineering]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Principal Data Platform Engineer | Event Streaming, SQL & Analytics Infrastructure
+    opening_summary: Data platform architect focused on reliable event-driven ingestion pipelines, PostgreSQL and analytics warehouse modeling, data quality contracts, and self-service developer tooling.
+    capability_themes: [event-driven data pipelines, PostgreSQL and warehouse modeling, data quality and governance, cloud automation]
+    evidence_anchors: [Barton Creek Data streaming ingestion platform, Cedar Cloud Systems analytics schemas]
+    evidence_keywords: [Kafka, streaming, PostgreSQL, SQL, data platform, ETL, Barton Creek Data]
+    areas_to_deemphasize: [unsupported ML research claims]
+    weak_evidence_notes: [Confirm exact data volumes and tooling before external use.]

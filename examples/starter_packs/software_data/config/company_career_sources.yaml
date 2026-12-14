@@ -1,0 +1,38 @@
+schema_version: "1"
+
+companies:
+  - canonical_company_name: Cedar Cloud Systems
+    aliases: [Cedar Cloud]
+    official_careers_url: https://careers.cedar-cloud.example/jobs
+    careers_domain: careers.cedar-cloud.example
+    discovery_provider: greenhouse
+    application_ats_provider: greenhouse
+    provider_evidence_url: https://job-boards.greenhouse.io/cedarclouddemo
+    discovery_mode: structured_api
+    source_identifier: cedarclouddemo
+    source_policy_status: approved_structured_public
+    source_policy_notes: Fictional starter pack company for offline demonstration.
+    source_policy_reviewed_at: 2026-07-15
+    priority: high
+    enabled: true
+    location_filters: [Remote, Austin]
+    domain_filters: [distributed systems, Python, Go, cloud]
+    notes: Replace with real employers you want to track.
+
+  - canonical_company_name: Barton Creek Data
+    aliases: [Barton Creek]
+    official_careers_url: https://careers.bartoncreek-data.example/openings
+    careers_domain: careers.bartoncreek-data.example
+    discovery_provider: ashby
+    application_ats_provider: ashby
+    provider_evidence_url: https://jobs.ashbyhq.com/bartoncreekdemo
+    discovery_mode: structured_api
+    source_identifier: bartoncreekdemo
+    source_policy_status: approved_structured_public
+    source_policy_notes: Fictional starter pack company for offline demonstration.
+    source_policy_reviewed_at: 2026-07-15
+    priority: high
+    enabled: true
+    location_filters: [Remote, Austin]
+    domain_filters: [data platform, SQL, streaming]
+    notes: Replace with real employers you want to track.

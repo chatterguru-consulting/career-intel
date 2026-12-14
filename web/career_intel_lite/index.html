@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <title>Career Intel Lite — Private In-Browser Job Search</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-row">
+      <div>
+        <h1 class="site-title">Career Intel Lite</h1>
+        <p class="site-subtitle">Private, zero-backend job matching and company exploration — set up in 5 minutes.</p>
+      </div>
+      <div class="privacy-pill" role="note">
+        100% in your browser · Zero uploads · Exportable to Desktop App
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav class="tabs" role="tablist" aria-label="Career Intel Lite Views">
+      <button id="tab-setup" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-setup" type="button">
+        1. 5-Minute Setup
+      </button>
+      <button id="tab-jobs" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-jobs" type="button">
+        2. Ranked Jobs
+      </button>
+      <button id="tab-companies" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-companies" type="button">
+        3. Discover Companies
+      </button>
+    </nav>
+
+    <div id="status-bar" class="status-bar" role="status" aria-live="polite">
+      Loading public demo index and curated company directory from this site...
+    </div>
+
+    <section id="panel-setup" class="panel" role="tabpanel" aria-labelledby="tab-setup">
+      <h2>Your Search Criteria</h2>
+      <p class="help-text">
+        Everything stays in your browser's local storage. Export your profile JSON anytime to open it in the full Desktop App.
+      </p>
+
+      <div class="field field-spaced">
+        <label for="preset-select">Start from a template</label>
+        <select id="preset-select">
+          <option value="software_data">Software &amp; Data Engineering</option>
+          <option value="aerospace_rf">Aerospace / RF / Hardware</option>
+          <option value="healthcare_clinical">Healthcare / Clinical</option>
+          <option value="operations_business">Operations &amp; Business</option>
+          <option value="blank">Blank (build from scratch)</option>
+        </select>
+      </div>
+
+      <form id="profile-form">
+        <div class="grid-2">
+          <div class="field">
+            <label for="display-name">Profile label</label>
+            <input id="display-name" type="text" placeholder="e.g., Alex — Robotics">
+          </div>
+          <div class="field">
+            <label for="remote-pref">Work model preference</label>
+            <select id="remote-pref">
+              <option value="remote_only">Remote only</option>
+              <option value="remote_first">Remote first (local hybrid OK)</option>
+              <option value="hybrid_preferred">Hybrid preferred</option>
+              <option value="onsite_preferred">Onsite preferred</option>
+              <option value="open">Open to any work model</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="role-families">Target role titles (comma-separated)</label>
+            <input id="role-families" type="text" placeholder="Staff Platform Engineer, Data Architect">
+          </div>
+          <div class="field">
+            <label for="domains">Target skills &amp; domains (comma-separated)</label>
+            <input id="domains" type="text" placeholder="Python, PostgreSQL, Kubernetes">
+          </div>
+          <div class="field">
+            <label for="home-zones">Preferred cities / metros (comma-separated)</label>
+            <input id="home-zones" type="text" placeholder="Austin, Reston, Boston">
+          </div>
+          <div class="field">
+            <label for="dealbreakers">Dealbreakers to flag (comma-separated)</label>
+            <input id="dealbreakers" type="text" placeholder="24/7 primary on-call">
+          </div>
+          <div class="field">
+            <label for="w2-min">Annual pay floor (USD, optional)</label>
+            <input id="w2-min" type="number" min="0" step="5000" placeholder="190000">
+          </div>
+          <div class="field">
+            <label for="w2-target">Annual pay target (USD, optional)</label>
+            <input id="w2-target" type="number" min="0" step="5000" placeholder="225000">
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary">Save Criteria &amp; View Ranked Jobs</button>
+          <button id="export-profile-btn" type="button" class="btn">Export Profile JSON (Desktop Compatible)</button>
+          <button id="import-profile-btn" type="button" class="btn">Import Profile JSON</button>
+          <input id="import-profile-input" type="file" accept="application/json,.json" class="visually-hidden" tabindex="-1" aria-hidden="true">
+          <button id="reset-profile-btn" type="button" class="btn">Reset Local Data</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="panel-jobs" class="panel" role="tabpanel" aria-labelledby="tab-jobs" hidden>
+      <h2>Ranked Public Jobs</h2>
+      <div class="grid-3">
+        <div class="field">
+          <label for="job-search">Search title, company, or skill</label>
+          <input id="job-search" type="search" placeholder="Filter jobs...">
+        </div>
+        <div class="field">
+          <label for="job-work-model">Work model</label>
+          <select id="job-work-model">
+            <option value="all">All work models</option>
+            <option value="remote">Remote</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="onsite">Onsite</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="job-pay-filter">Pay transparency</label>
+          <select id="job-pay-filter">
+            <option value="all">All postings</option>
+            <option value="posted_only">Posted pay only</option>
+          </select>
+        </div>
+      </div>
+      <div id="jobs-list" class="card-list"></div>
+    </section>
+
+    <section id="panel-companies" class="panel" role="tabpanel" aria-labelledby="tab-companies" hidden>
+      <h2>Discover Curated Companies</h2>
+      <p class="help-text">
+        Browse verified official careers pages across industries. Saved watchlist items stay strictly in your browser.
+      </p>
+      <div class="grid-3">
+        <div class="field">
+          <label for="company-search">Search employer, mission, or hub</label>
+          <input id="company-search" type="search" placeholder="e.g., climate, Boston, robotics...">
+        </div>
+        <div class="field">
+          <label for="company-pack">Industry pack</label>
+          <select id="company-pack">
+            <option value="all">All industries</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="company-remote">Remote posture</label>
+          <select id="company-remote">
+            <option value="all">All postures</option>
+            <option value="remote_first">Remote-first</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="onsite_primary">Onsite-primary</option>
+            <option value="mixed">Mixed</option>
+          </select>
+        </div>
+      </div>
+      <div id="companies-list" class="card-list"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    Career Intel Lite · Informational job-search aid only (not legal, career, or financial advice) · All profile data stays in your browser.
+  </footer>
+
+  <script src="./matcher.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Synthetic starter scoring config for Software & Data Engineering.
+
+weights:
+  technical_match: 30
+  compensation_fit: 20
+  location_fit: 15
+  clearance_leverage: 0
+  business_development: 10
+  strategic_career: 20
+  application_effort: 5
+
+targets:
+  w2_current_baseline: 175000
+  w2_min: 195000
+  w2_target: 230000
+  consulting_hourly_current_baseline: 130
+  consulting_hourly_min: 155
+  consulting_hourly_target: 200
+  technical_keyword_target: 7
+  business_keyword_target: 4
+  strategic_keyword_target: 5
+  strategic_category_target: 4
+  target_company_strategic_bonus: 15
+  compensation_range_uncertainty_penalty: 10
+  hard_gap_effort_penalty: 8
+
+technical_keywords: [Python, Go, SQL, PostgreSQL, Kubernetes, Kafka, distributed systems, data platform, ETL, API, observability, Terraform, AWS, cloud architecture, microservices]
+location_keywords: [Remote, Austin, Round Rock, Cedar Park, Pflugerville, Texas]
+business_keywords: [advisory, architecture review, fractional, consulting, technical due diligence, contract]
+strategic_keywords: [staff, principal, architect, platform, distributed systems, reliability, data platform, technical lead]

@@ -1,0 +1,28 @@
+# Synthetic resume tailoring angles for Aerospace, RF & Hardware Systems.
+
+angles:
+  radar_phased_array:
+    display_name: Radar Algorithms / Phased Array
+    opportunity_keywords: [radar, AESA, phased array, beam steering, calibration, detection, tracking, MATLAB, Python]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Principal RF & Radar Systems Engineer | AESA Phased Array | Modeling & Verification
+    opening_summary: Senior aerospace and RF systems engineer focused on AESA phased-array modeling, radar performance-analysis tooling, SDR receiver concepts, and multidisciplinary MBSE verification.
+    capability_themes: [radar algorithm and performance tooling, AESA phased-array modeling, RF/SDR architecture, MBSE systems verification]
+    evidence_anchors: [Apex Sensor Systems radar performance tooling, Meridian Space Labs SATCOM ground engineering]
+    evidence_keywords: [radar, AESA, phased array, beam steering, MATLAB, Python, Apex Sensor Systems]
+    areas_to_deemphasize: [unrelated consumer software claims]
+    weak_evidence_notes: [Replace fictional starter examples with your own verified projects.]
+
+  systems_mbse:
+    display_name: Systems Engineering / MBSE
+    opportunity_keywords: [systems engineering, MBSE, SysML, architecture, requirements, verification, integration, chief engineer]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Principal Systems Architect | End-to-End Hardware, Firmware & Algorithm Integration | MBSE
+    opening_summary: Systems architect aligning hardware, firmware, software, and modeling teams through clear requirements baselines, MBSE/SysML models, and verification planning.
+    capability_themes: [end-to-end systems architecture, MBSE/SysML modeling, requirements and interface control, integration and verification]
+    evidence_anchors: [Northstar Avionics lead systems architecture, Meridian Space Labs MBSE baseline refinement]
+    evidence_keywords: [systems engineering, MBSE, SysML, architecture, verification, Northstar Avionics]
+    areas_to_deemphasize: [narrow single-subsystem implementation claims unless requested]
+    weak_evidence_notes: [Verify formal chief-engineer title language against your real history.]

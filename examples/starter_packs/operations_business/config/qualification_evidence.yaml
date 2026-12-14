@@ -1,0 +1,61 @@
+# Synthetic qualification evidence catalog for Operations, Strategy & Business.
+
+schema_version: "1"
+
+capabilities:
+  - id: bizops_strategy_planning
+    display_name: Business operations, annual planning, and KPI governance
+    evidence_state: evidence_found
+    match_terms:
+      - business operations
+      - bizops
+      - operating plan
+      - kpi
+      - executive reporting
+      - strategic planning
+      - chief of staff
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — quarterly operating cadence, KPI frameworks, and annual operating plan ownership."
+    cautions:
+      - Replace synthetic starter examples with your own verified business impact.
+
+  - id: supply_chain_vendor_ops
+    display_name: Supply chain, vendor management, and process improvement
+    evidence_state: evidence_found
+    match_terms:
+      - supply chain
+      - vendor management
+      - procurement
+      - process optimization
+      - capacity planning
+      - lean operations
+    evidence_anchors:
+      - "MASTER_RESUME: Experience — vendor SLA governance, demand forecasting, and cross-site process standardization."
+    cautions:
+      - Verify specific ERP tools and spend scope before external use.
+
+  - id: analytics_forecasting
+    display_name: Operational analytics, SQL, and financial modeling
+    evidence_state: evidence_found
+    match_terms:
+      - sql
+      - forecasting
+      - financial modeling
+      - dashboard
+      - bi
+      - revops
+    evidence_anchors:
+      - "MASTER_RESUME: Technical Skills — SQL reporting, BI dashboards, capacity models, and variance analysis."
+    cautions:
+      - Confirm exact BI stack and financial-ownership level.
+
+  - id: quantified_experience
+    display_name: Quantified years in requested scope
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "PROFILE: Confirm your actual years of experience per operations discipline."
+    cautions:
+      - Verify exact years and headcount/budget authority manually.

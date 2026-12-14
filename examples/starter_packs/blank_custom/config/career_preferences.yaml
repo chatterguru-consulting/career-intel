@@ -1,0 +1,26 @@
+# Neutral blank commute and location template. Add your own metro zones.
+
+scores:
+  remote: 95
+  very_short_onsite: 90
+  very_short_hybrid: 95
+  nearby_onsite: 80
+  nearby_hybrid: 85
+  moderate_onsite: 60
+  moderate_hybrid: 70
+  long_onsite: 35
+  long_hybrid: 45
+  distant_us: 20
+  relocation_required: 15
+  unknown: 55
+
+locations:
+  very_short: []
+  nearby: []
+  moderate: []
+  long: []
+  broad_region: []
+  distant_us: []
+
+relocation_required_signals: [relocation required, must relocate, willing to relocate]
+relocation_support_signals: [relocation assistance available, relocation package available]

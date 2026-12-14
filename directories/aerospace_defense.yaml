@@ -1,0 +1,78 @@
+schema_version: "1"
+pack_id: aerospace_defense
+display_name: Aerospace, Space & Defense Technology
+description: Autonomous defense systems, small-satellite constellations, launch vehicles, and specialized aerospace engineering firms.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: Anduril Industries
+    aliases: [Anduril]
+    official_careers_url: https://www.anduril.com/careers/
+    mission_summary: Autonomous defense systems, counter-UAS, Lattice command-and-control software, and sensor fusion hardware.
+    size_band: growth
+    remote_posture: onsite_primary
+    hub_metros: [Costa Mesa CA, Seattle WA, Boston MA, Washington DC, Atlanta GA]
+    industry_tags: [defense tech, autonomy, sensors, RF, C2, aerospace]
+    discovery_provider: greenhouse
+    source_identifier: andurilindustries
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Shield AI
+    aliases: []
+    official_careers_url: https://shield.ai/careers/
+    mission_summary: AI pilot autonomy software (Hivemind) and unmanned aircraft systems for defense and aviation missions.
+    size_band: growth
+    remote_posture: hybrid
+    hub_metros: [San Diego CA, Dallas TX, Washington DC, Boston MA]
+    industry_tags: [autonomy, aerospace, unmanned aircraft, defense tech, robotics]
+    discovery_provider: lever
+    source_identifier: shieldai
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Rocket Lab
+    aliases: [Rocket Lab USA]
+    official_careers_url: https://www.rocketlabusa.com/careers/
+    mission_summary: Small and medium orbital launch vehicles (Electron, Neutron), spacecraft platforms, and space systems components.
+    size_band: growth
+    remote_posture: onsite_primary
+    hub_metros: [Long Beach CA, Littleton CO, Wallops Island VA, Albuquerque NM]
+    industry_tags: [space launch, spacecraft, avionics, propulsion, aerospace]
+    discovery_provider: greenhouse
+    source_identifier: rocketlab
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Planet Labs
+    aliases: [Planet]
+    official_careers_url: https://www.planet.com/company/careers/
+    mission_summary: Daily global Earth-observation satellite constellations and geospatial analytics platforms.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [San Francisco CA, Washington DC, Remote US]
+    industry_tags: [earth observation, LEO satellites, geospatial, space ground systems]
+    discovery_provider: greenhouse
+    source_identifier: planetlabs
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Capella Space
+    aliases: []
+    official_careers_url: https://www.capellaspace.com/careers/
+    mission_summary: Commercial synthetic aperture radar (SAR) satellite constellation delivering all-weather Earth imaging.
+    size_band: startup
+    remote_posture: hybrid
+    hub_metros: [San Francisco CA, Louisville CO, Washington DC]
+    industry_tags: [SAR radar, RF, space systems, signal processing, satellite]
+    discovery_provider: greenhouse
+    source_identifier: capellaspace
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Firefly Aerospace
+    aliases: [Firefly]
+    official_careers_url: https://fireflyspace.com/careers/
+    mission_summary: Responsive orbital launch vehicles, lunar landers (Blue Ghost), and in-space orbital transfer vehicles.
+    size_band: midsize
+    remote_posture: onsite_primary
+    hub_metros: [Cedar Park TX, Austin TX, Washington DC]
+    industry_tags: [space launch, lunar lander, propulsion, avionics, aerospace]
+    discovery_provider: custom_careers_page
+    source_identifier: ""
+    verification_status: catalog_seeded

@@ -1,0 +1,7 @@
+schema_version: "1"
+pack_id: healthcare_clinical
+display_name: Healthcare & Clinical Operations
+summary: Clinical operations, health informatics, EHR workflows, quality improvement, and patient safety starter workspace.
+audience: Clinical operations managers, nursing/clinical informatics specialists, and healthcare quality leaders.
+sample_persona: Priya Nair (fictional)
+has_sample_opportunities: true

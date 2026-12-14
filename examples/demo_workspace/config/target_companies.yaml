@@ -1,0 +1,17 @@
+# Synthetic demo target companies (100% fictional organizations).
+
+scoring:
+  strategic_bonus: 15
+
+target_companies:
+  profile_preferred: [Apex Sensor Systems, Meridian Space Labs, Northstar Avionics, Summit RF Works, Clearwater Robotics]
+  radar_rf_specialists: [Apex Sensor Systems, Summit RF Works, Harbor Radar Group]
+  space_satcom: [Meridian Space Labs, Orbital Link Corp]
+  autonomy_robotics: [Clearwater Robotics, Northstar Avionics]
+
+aliases:
+  Apex Sensor Systems: [Apex Sensors, ASSI]
+  Meridian Space Labs: [Meridian Space, MSL]
+  Northstar Avionics: [Northstar]
+  Summit RF Works: [Summit RF]
+  Clearwater Robotics: [Clearwater]

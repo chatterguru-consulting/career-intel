@@ -1,0 +1,78 @@
+# Synthetic qualification evidence catalog for Software & Data Engineering.
+
+schema_version: "1"
+
+capabilities:
+  - id: backend_distributed_systems
+    display_name: Distributed backend systems (Python and Go)
+    evidence_state: evidence_found
+    match_terms:
+      - python
+      - golang
+      - go
+      - distributed systems
+      - backend services
+      - microservices
+      - api design
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — Python and Go distributed backend services, API design, and reliability."
+    cautions:
+      - Replace synthetic starter examples with your own verified production systems.
+
+  - id: data_platforms_sql
+    display_name: Data platforms, streaming pipelines, and SQL
+    evidence_state: evidence_found
+    match_terms:
+      - data platform
+      - streaming
+      - kafka
+      - postgresql
+      - sql
+      - data modeling
+      - etl
+      - analytics pipeline
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — event-driven data ingestion, PostgreSQL tuning, and warehouse modeling."
+    cautions:
+      - Verify exact throughput scale and warehouse stack against your real work history.
+
+  - id: cloud_infrastructure_reliability
+    display_name: Cloud infrastructure, Kubernetes, and observability
+    evidence_state: evidence_found
+    match_terms:
+      - kubernetes
+      - terraform
+      - aws
+      - cloud architecture
+      - observability
+      - slo
+      - reliability
+    evidence_anchors:
+      - "MASTER_RESUME: Technical Skills — AWS, Terraform, Kubernetes, OpenTelemetry, and SLO reliability practices."
+    cautions:
+      - Confirm exact cloud provider and on-call scope before external claims.
+
+  - id: technical_leadership
+    display_name: Staff technical leadership and mentoring
+    evidence_state: evidence_found
+    match_terms:
+      - staff engineer
+      - technical leadership
+      - architecture review
+      - mentoring
+      - cross-functional
+    evidence_anchors:
+      - "MASTER_RESUME: Experience — led architecture design reviews and mentored cross-functional engineers."
+    cautions:
+      - Distinguish staff technical leadership from formal people-management authority.
+
+  - id: quantified_experience
+    display_name: Quantified years in requested scope
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "PROFILE: Confirm your actual years of experience in each requested technology."
+    cautions:
+      - Always verify exact years per stack before applying.

@@ -1,0 +1,7 @@
+schema_version: "1"
+pack_id: software_data
+display_name: Software & Data Engineering
+summary: Backend, distributed systems, cloud platform, and data engineering starter workspace.
+audience: Staff, principal, and senior software or data engineers targeting remote-first or Austin metro teams.
+sample_persona: Devon Park (fictional)
+has_sample_opportunities: true

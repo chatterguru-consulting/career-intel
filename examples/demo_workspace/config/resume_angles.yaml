@@ -1,0 +1,94 @@
+# Synthetic demo resume tailoring angles (100% fictional organizations).
+
+angles:
+  radar_algorithms:
+    display_name: Radar Algorithms / Phased Array
+    opportunity_keywords: [radar, radar algorithm, radar algorithms, phased array, AESA, beam steering, beam pattern, array calibration, G/T, detection, tracking, track, seeker, sensor, signal processing, waveform selection, detector performance, tracker performance, performance analysis]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Radar/RF Systems Engineering Leader | AESA / Phased Array | Radar Algorithms | DSP
+    opening_summary: Senior radar and RF systems engineer with experience in AESA/phased-array modeling and analysis, beam-pattern analysis and beam steering, array calibration, G/T assessment, radar algorithms, and radar performance-analysis tooling across search/track behavior, waveform selection, detection, and tracking.
+    capability_themes: [radar algorithm development and performance-analysis tooling, AESA and phased-array modeling and analysis, beam-pattern analysis / beam steering / array calibration / G/T assessment, detection and tracking performance, MATLAB/Python analysis and technical baseline support]
+    evidence_anchors: [Apex Sensor Systems radar algorithm and performance-analysis tooling leadership, Summit RF Works phased-array and sensor modeling and calibration work, Northstar Avionics RF/EW architecture and system performance modeling]
+    evidence_keywords: [Apex Sensor Systems, radar algorithm, performance analysis, waveform selection, detector performance, tracker performance, phased array, AESA, beam steering, beam pattern, array calibration, G/T, detection, tracking, Summit RF Works, seeker, sensor, signal processing, Northstar Avionics, RF/EW, modeling]
+    areas_to_deemphasize: [business-development narrative unless opportunity asks for capture or consulting, unrelated commercial software product claims]
+    weak_evidence_notes: ["Keep phased-array, calibration, and radar performance-tooling descriptions generic and verified."]
+
+  rf_ew_ep:
+    display_name: RF / EW / Electronic Protection
+    opportunity_keywords: [RF, electronic warfare, EW, electronic protection, anti-jam, jammer, GPS, GNSS, datalink, RF payload, countermeasure, spectrum, SDR, software-defined radio, receiver architecture, HFSS, G/T, phased array, AESA]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: RF/EW Systems Engineering Leader | SDR & Receiver Architecture | AESA / Electronic Protection
+    opening_summary: Senior RF and electronic-warfare systems engineer with experience across end-to-end RF/EW/communications architecture, software-defined radio and receiver architectures, HFSS simulation output analysis, phased-array G/T and beam-pattern evaluation, electronic protection concepts, and datalinks.
+    capability_themes: [end-to-end RF/EW/communications architecture, software-defined radio and receiver architectures, HFSS simulation output analysis and G/T assessment, electronic warfare / protection / anti-jam datalinks, modeling and simulation / integration and verification]
+    evidence_anchors: [Northstar Avionics end-to-end RF electronic-warfare architecture and modeling, SDR and receiver-architecture engineering experience, HFSS simulation interpretation and phased-array G/T analysis, Summit RF Works anti-jam datalink concepts, Meridian Space Labs RF and SATCOM trade studies]
+    evidence_keywords: [RF electronic-warfare, electronic warfare, electronic protection, anti-jam, datalink, RF systems engineering, SDR, software-defined radio, receiver architecture, HFSS, G/T, phased array, AESA, Northstar Avionics, Summit RF Works, Meridian Space Labs]
+    areas_to_deemphasize: [deep implementation details for controlled waveforms, commercial IT security claims unless directly requested]
+    weak_evidence_notes: ["Keep EW, receiver, and electronic-protection language generic and verified."]
+
+  satcom_sda_space:
+    display_name: SATCOM / SDA / Space Ground Systems
+    opportunity_keywords: [SATCOM, MUOS, SDA, LEO, space, ground system, ground systems, tracking layer, link budget, satellite, mission data processing, coverage, SSA]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: RF Space Systems Leader | SATCOM | SDA Ground Systems | Tracking and MBSE
+    opening_summary: Senior systems engineer with SATCOM, MUOS-class ground systems, SDA/LEO ground mission data processing, link-budget trade, tracking, coverage-prototyping, and MBSE-supported architecture experience.
+    capability_themes: [SATCOM ground systems, SDA/LEO ground mission processing, link-budget trades, tracking and coverage prototyping, MBSE and systems architecture]
+    evidence_anchors: [Meridian Space Labs SATCOM ground-system engineering, Meridian Space Labs LEO tracking-layer ground mission data processing, Northstar Avionics space/RF payload concepts]
+    evidence_keywords: [MUOS, SATCOM, SDA, LEO, tracking-layer, ground mission data processing, link-budget, coverage, space situational awareness, RF payload, Meridian Space Labs]
+    areas_to_deemphasize: [non-space radar-only detail unless it supports tracking or RF analysis, unsupported spacecraft bus or orbital operations ownership]
+    weak_evidence_notes: [Verify space-domain scope before external use.]
+
+  systems_mbse_chief:
+    display_name: Systems Engineering / MBSE / Chief Engineer
+    opportunity_keywords: [systems engineering, MBSE, SysML, chief engineer, architecture, architect, end-to-end architecture, requirements, interfaces, verification, integration, technical baseline, system performance analysis, lead engineer]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Principal Systems Engineer | End-to-End Radar/RF/EW Architecture | MBSE & Technical Leadership
+    opening_summary: Senior systems engineering leader with end-to-end radar, EW, and communications architecture experience spanning hardware, firmware, software, algorithms, system performance analysis and improvement, MBSE/SysML, requirements, interfaces, and multidisciplinary execution.
+    capability_themes: [end-to-end hardware/firmware/software/algorithm architecture, system performance analysis and improvement, requirements / interfaces / MBSE / SysML, multidisciplinary technical leadership, technical baseline and stakeholder decision support]
+    evidence_anchors: [Northstar Avionics lead system architect across hardware/firmware/software/algorithms, Meridian Space Labs MBSE-supported capability refinement, Apex Sensor Systems technical baseline and radar performance-analysis tooling leadership]
+    evidence_keywords: [systems engineering, MBSE, SysML, architecture, end-to-end, hardware, firmware, software, algorithms, requirements, interfaces, verification, integration, lead system architect, technical baseline, performance analysis]
+    areas_to_deemphasize: [hands-on algorithm detail unless the role requires it, narrow coding claims for non-software leadership roles]
+    weak_evidence_notes: [Verify chief-engineer title language before using it as a formal past title.]
+
+  dsp_modeling_software:
+    display_name: Engineering Modeling / Simulation / Technical Prototyping
+    opportunity_keywords: [DSP, signal processing, modeling, simulation, HFSS, SDR, receiver architecture, beam pattern, MATLAB, Python, C++, algorithm, data analysis, digital signal processing, prototype, automation]
+    required_signal_keywords: [DSP, signal processing, modeling, simulation, MATLAB, HFSS, engineering analysis, radar, RF]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Systems Engineer | RF/Sensor Modeling & Analysis Tooling | MATLAB/Python/C++ Prototyping
+    opening_summary: Senior systems engineer with RF and sensor-domain experience, ownership of radar performance-analysis tooling, HFSS simulation-output interpretation, SDR/receiver modeling, MATLAB/Python/C++ technical prototyping, and practical hardware and integration awareness.
+    capability_themes: [RF and sensor-domain systems engineering, radar performance-analysis tooling and sensor modeling, SDR / receiver and HFSS simulation analysis, MATLAB/Python/C++ technical prototyping, hardware-aware integration support]
+    evidence_anchors: ["Radar performance-analysis tooling covering search/track beams, waveform selection, detector, and tracker behavior", Summit RF Works signal-processing and simulation work, Meridian Space Labs MATLAB communications modeling, HFSS simulation-output analysis]
+    evidence_keywords: [DSP, signal processing, MATLAB, Python, C++, HFSS, SDR, modeling, simulation, waveform selection, detector performance, tracker performance, data visualization, automation, communications models]
+    areas_to_deemphasize: [unsupported full-stack product engineering claims, unrelated consumer software claims]
+    weak_evidence_notes: ["For broad software jobs, frame evidence as engineering modeling and technical prototyping unless full product-stack evidence is verified."]
+
+  executive_technical_leadership:
+    display_name: Executive Technical Leadership
+    opportunity_keywords: [technical director, director, executive, principal, senior principal, chief engineer, lead, leadership, strategy, proposal, capture, mentor, team, program, roadmap, stakeholder, communication]
+    relevant_opportunity_types: [W-2 job, 1099 contract, networking/recruiter target, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Engineering Leader | Systems Architecture | Radar/RF/Space Technical Strategy
+    opening_summary: Senior engineering leader with experience mentoring engineers, leading multidisciplinary technical work, supporting proposals, translating analysis into stakeholder decisions, and aligning systems architecture with program outcomes.
+    capability_themes: [technical leadership, multidisciplinary team mentoring, proposal and capture support, stakeholder communication, technical strategy]
+    evidence_anchors: [Northstar Avionics multidisciplinary technical leadership, Alvarez Systems Consulting founder/principal consultant experience, proposal and business-development support themes]
+    evidence_keywords: [technical leadership, mentoring, proposal, capture, multidisciplinary, stakeholder, communication, founder, principal consultant, business-development]
+    areas_to_deemphasize: [individual-contributor-only detail unless used as credibility evidence]
+    weak_evidence_notes: [Verify formal people-management scope before claiming direct-report authority.]
+
+  chatterguru_business:
+    display_name: Consulting / Business Development
+    opportunity_keywords: [subcontract, teaming, proposal, RFI, RFP, RFQ, SBIR, STTR, SAM.gov, consulting, consultant, capture, business development, capability statement, prime, task order, IDIQ]
+    relevant_opportunity_types: [prime subcontracting lead, SBIR/STTR, SAM.gov opportunity, RFI/RFP]
+    preferred_contact_profile: chatterguru_business
+    suggested_headline: Alvarez Systems Consulting | Systems Engineering | Radar/RF/EW/Space | Technical Prototyping
+    opening_summary: Alvarez Systems Consulting LLC provides systems engineering, radar/RF/EW/space-domain engineering, technical prototyping, proposal support, and fractional technical leadership for aerospace and technology teams.
+    capability_themes: [consulting capability positioning, proposal and teaming support, radar/RF/EW/space systems engineering, modeling and rapid prototyping, fractional technical leadership]
+    evidence_anchors: [Alvarez Systems Consulting founder/principal consultant section, Meridian Space Labs corp-to-corp engagement, proposal/business-development support themes]
+    evidence_keywords: [Alvarez Systems Consulting, founder, principal consultant, corp-to-corp, Meridian Space Labs, proposal, business-development, capability statement, consulting]
+    areas_to_deemphasize: [personal W-2 relocation narrative, private compensation or contract-rate details]
+    weak_evidence_notes: [Flag conflict-of-interest and customer-claim review before outreach.]

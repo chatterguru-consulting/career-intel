@@ -1,0 +1,29 @@
+# Synthetic demo commute and lifestyle preferences (100% fake locations).
+
+scores:
+  remote: 94
+  very_short_onsite: 96
+  very_short_hybrid: 95
+  nearby_onsite: 85
+  nearby_hybrid: 88
+  moderate_onsite: 68
+  moderate_hybrid: 75
+  long_onsite: 48
+  long_hybrid: 58
+  distant_us: 25
+  relocation_required: 18
+  unknown: 55
+  chatterguru_remote: 92
+  chatterguru_local_hybrid: 84
+  chatterguru_onsite_travel: 64
+  chatterguru_unknown: 70
+
+locations:
+  very_short: [Oakridge, Lakeview]
+  nearby: [Brookside, Pinehurst, Hillcrest]
+  moderate: [Riverdale, Metro Center, Fairview, Harborview]
+  long: [Southport, Bayside, Eastfield]
+  distant_us: [West Coast Hub, Sunbelt City, Pacific Metro, Mountain View]
+
+relocation_required_signals: [relocation required, must relocate, willing to relocate]
+relocation_support_signals: [relocation assistance available, relocation package available]

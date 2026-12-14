@@ -1,0 +1,17 @@
+[server]
+headless = true
+enableCORS = true
+enableXsrfProtection = true
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#0b5e57"
+backgroundColor = "#f5f7f6"
+secondaryBackgroundColor = "#eef2f1"
+textColor = "#17212b"

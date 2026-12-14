@@ -1,0 +1,60 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pytest_tmp/
+owner_workspace/
+.owner_ws_stage_*/
+.venv/
+venv/
+build/
+dist/
+*.egg-info/
+
+# Common local exports and source documents stay out of git by default.
+*.docx
+*.pdf
+*.xlsx
+*.csv
+*.eml
+*.msg
+!resumes/source/*Master_Resume.docx
+
+# Generated reports stay local unless explicitly curated.
+reports/*.md
+reports/*.json
+!reports/.gitkeep
+
+# Real manually captured opportunities may contain private notes or source text.
+data/raw/job_posts/*.md
+!data/raw/job_posts/.gitkeep
+data/raw/contracting_opportunities/*.md
+!data/raw/contracting_opportunities/.gitkeep
+
+# User-owned private source material and local research exports.
+data/profile/*
+!data/profile/.gitkeep
+data/profile/private/
+data/profile/resumes/
+data/profile/company_lists/
+data/profile/email_summaries/
+data/resume/
+data/resumes/
+data/private/
+data/discovery/
+data/pursuits/
+private/
+private_notes/
+private_resumes/
+local_company_lists/
+company_lists/
+exports/
+data/exports/
+*.local.md
+*.private.md
+
+# Tailored resumes are generated/private unless deliberately promoted.
+resumes/tailored/*
+!resumes/tailored/.gitkeep
+
+# Workspaces created by the setup wizard hold personal job-search data.
+workspaces/

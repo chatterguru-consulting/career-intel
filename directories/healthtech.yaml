@@ -1,0 +1,75 @@
+schema_version: "1"
+pack_id: healthtech
+display_name: HealthTech, Clinical Data & Biotech
+description: Precision medicine, clinical oncology data platforms, computational drug discovery, and modern care-delivery organizations.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: Tempus
+    aliases: [Tempus AI]
+    official_careers_url: https://www.tempus.com/careers/
+    mission_summary: Precision medicine combining genomic sequencing, clinical data pipelines, and oncology decision support.
+    size_band: growth
+    remote_posture: hybrid
+    hub_metros: [Chicago IL, New York NY, Raleigh-Durham NC, Remote US]
+    industry_tags: [precision medicine, clinical data, bioinformatics, healthcare analytics, genomics]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Recursion
+    aliases: [Recursion Pharmaceuticals]
+    official_careers_url: https://www.recursion.com/careers
+    mission_summary: Tech-enabled drug discovery combining automated wet-lab biology with large-scale phenomics and ML models.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [Salt Lake City UT, Boston MA, San Francisco Bay Area CA]
+    industry_tags: [computational biology, drug discovery, lab automation, data science, healthtech]
+    discovery_provider: greenhouse
+    source_identifier: recursionpharmaceuticals
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Flatiron Health
+    aliases: [Flatiron]
+    official_careers_url: https://flatiron.com/careers/
+    mission_summary: Oncology EHR workflows, real-world clinical evidence, and clinical trial software serving cancer care providers.
+    size_band: growth
+    remote_posture: hybrid
+    hub_metros: [New York NY, Boston MA, Remote US]
+    industry_tags: [oncology, EHR, clinical informatics, real-world evidence, health data]
+    discovery_provider: greenhouse
+    source_identifier: flatironhealth
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Color Health
+    aliases: [Color]
+    official_careers_url: https://www.color.com/careers
+    mission_summary: Virtual cancer care navigation, population-scale screening programs, and clinical infrastructure for employers and health systems.
+    size_band: midsize
+    remote_posture: remote_first
+    hub_metros: [Burlingame CA, Remote US]
+    industry_tags: [virtual care, clinical operations, population health, healthcare software]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Devoted Health
+    aliases: []
+    official_careers_url: https://www.devoted.com/careers/
+    mission_summary: Technology-enabled Medicare Advantage health plan and integrated home/virtual care delivery for older adults.
+    size_band: growth
+    remote_posture: remote_first
+    hub_metros: [Waltham MA, Remote US]
+    industry_tags: [care delivery, clinical operations, Medicare, health systems, product engineering]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Oura
+    aliases: [Oura Health]
+    official_careers_url: https://ouraring.com/careers
+    mission_summary: Wearable biometric sensing rings and preventive sleep, recovery, and cardiovascular health analytics.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [San Francisco CA, San Diego CA, Remote US]
+    industry_tags: [wearables, biometric sensors, signal processing, digital health, consumer hardware]
+    discovery_provider: greenhouse
+    source_identifier: oura
+    verification_status: catalog_seeded

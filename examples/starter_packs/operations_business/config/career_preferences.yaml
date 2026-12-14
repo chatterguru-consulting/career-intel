@@ -1,0 +1,26 @@
+# Synthetic commute and lifestyle preferences for Operations, Strategy & Business.
+
+scores:
+  remote: 96
+  very_short_onsite: 92
+  very_short_hybrid: 96
+  nearby_onsite: 84
+  nearby_hybrid: 90
+  moderate_onsite: 65
+  moderate_hybrid: 75
+  long_onsite: 40
+  long_hybrid: 54
+  distant_us: 20
+  relocation_required: 15
+  unknown: 55
+
+locations:
+  very_short: [Denver, Lakewood]
+  nearby: [Golden, Arvada, Littleton]
+  moderate: [Boulder, Broomfield, Aurora]
+  long: [Colorado Springs, Fort Collins]
+  broad_region: [Colorado]
+  distant_us: [New York, San Francisco, Miami]
+
+relocation_required_signals: [relocation required, must relocate, willing to relocate]
+relocation_support_signals: [relocation assistance available, relocation package available]

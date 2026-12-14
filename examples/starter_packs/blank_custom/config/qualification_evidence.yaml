@@ -1,0 +1,16 @@
+# Blank qualification evidence template.
+# Replace this single placeholder entry with verified capabilities from your own background.
+
+schema_version: "1"
+
+capabilities:
+  - id: quantified_experience
+    display_name: Quantified years in requested scope (blank starter safeguard)
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "PROFILE: Blank starter placeholder — add your own verified capabilities before drafting resumes."
+    cautions:
+      - This blank starter pack makes zero claims until you add your own verified evidence.

@@ -1,0 +1,30 @@
+# Synthetic starter scoring config for Healthcare & Clinical Operations.
+
+weights:
+  technical_match: 30
+  compensation_fit: 20
+  location_fit: 15
+  clearance_leverage: 0
+  business_development: 5
+  strategic_career: 25
+  application_effort: 5
+
+targets:
+  w2_current_baseline: 135000
+  w2_min: 148000
+  w2_target: 175000
+  consulting_hourly_current_baseline: 95
+  consulting_hourly_min: 115
+  consulting_hourly_target: 150
+  technical_keyword_target: 6
+  business_keyword_target: 4
+  strategic_keyword_target: 5
+  strategic_category_target: 4
+  target_company_strategic_bonus: 15
+  compensation_range_uncertainty_penalty: 10
+  hard_gap_effort_penalty: 8
+
+technical_keywords: [clinical operations, EHR, Epic, FHIR, HL7, clinical informatics, patient safety, quality improvement, care coordination, HIPAA, accreditation, ambulatory, population health]
+location_keywords: [Remote, Seattle, Bellevue, Redmond, Kirkland, Tacoma, Washington]
+business_keywords: [advisory, healthcare consulting, implementation partner, fractional, contract]
+strategic_keywords: [director, manager, clinical operations, informatics, quality, patient safety, transformation]

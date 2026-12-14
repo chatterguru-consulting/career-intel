@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: chatterguru-career-intel-workbench
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: CAREER_INTEL_HOSTED_MODE
+        value: "1"

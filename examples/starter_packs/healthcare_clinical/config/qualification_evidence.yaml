@@ -1,0 +1,74 @@
+# Synthetic qualification evidence catalog for Healthcare & Clinical Operations.
+
+schema_version: "1"
+
+capabilities:
+  - id: clinical_operations_leadership
+    display_name: Clinical operations and ambulatory care leadership
+    evidence_state: evidence_found
+    match_terms:
+      - clinical operations
+      - ambulatory operations
+      - care coordination
+      - staffing workflow
+      - clinic operations
+      - care delivery
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — multi-site ambulatory clinical operations and care-coordination workflow delivery."
+    cautions:
+      - Replace synthetic starter examples with your own verified clinic or hospital scope.
+
+  - id: clinical_informatics_ehr
+    display_name: Clinical informatics, EHR optimization, and interoperability
+    evidence_state: evidence_found
+    match_terms:
+      - clinical informatics
+      - ehr
+      - electronic health record
+      - hl7
+      - fhir
+      - clinical workflow
+      - interoperability
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — EHR clinical decision support, order-set optimization, and HL7/FHIR data workflows."
+    cautions:
+      - Verify specific vendor certifications before claiming them externally.
+
+  - id: quality_patient_safety
+    display_name: Healthcare quality improvement and regulatory readiness
+    evidence_state: evidence_found
+    match_terms:
+      - quality improvement
+      - patient safety
+      - accreditation
+      - hipaa
+      - regulatory compliance
+      - clinical governance
+    evidence_anchors:
+      - "MASTER_RESUME: Experience — led quality scorecards, patient-safety audits, and accreditation readiness reviews."
+    cautions:
+      - Confirm exact regulatory frameworks and audit roles.
+
+  - id: clinical_licensure
+    display_name: Clinical license or board certification
+    evidence_state: verification_required
+    match_terms:
+      - active license
+      - rn license
+      - board certified
+      - clinical certification
+    evidence_anchors:
+      - "PROFILE: Verify active state licensure and board credentials manually."
+    cautions:
+      - Never rely on template placeholders for regulated clinical credentials.
+
+  - id: quantified_experience
+    display_name: Quantified years in requested scope
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "PROFILE: Confirm your actual years of clinical operations or informatics experience manually."
+    cautions:
+      - Verify exact years per specialty and care setting before applying.

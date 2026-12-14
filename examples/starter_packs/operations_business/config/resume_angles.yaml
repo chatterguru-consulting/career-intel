@@ -1,0 +1,28 @@
+# Synthetic resume tailoring angles for Operations, Strategy & Business.
+
+angles:
+  bizops_strategy:
+    display_name: Business Operations & Strategy Leadership
+    opportunity_keywords: [business operations, BizOps, strategy, operating plan, chief of staff, KPI, forecasting, executive]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Business Operations & Strategy Leader | Operating Cadence, KPI Governance & Execution
+    opening_summary: Business operations leader partnering with executives on annual operating plans, KPI governance, capacity forecasting, and cross-functional strategic initiatives.
+    capability_themes: [operating cadence and annual planning, KPI and BI reporting, cross-functional program execution, vendor and process optimization]
+    evidence_anchors: [Front Range Mobility BizOps leadership, Alpine Grid Energy planning and analytics]
+    evidence_keywords: [business operations, strategy, KPI, operating plan, forecasting, Front Range Mobility]
+    areas_to_deemphasize: [unrelated software-engineering claims]
+    weak_evidence_notes: [Replace starter examples with your own verified metrics.]
+
+  supply_chain_ops:
+    display_name: Supply Chain & Process Optimization
+    opportunity_keywords: [supply chain, vendor management, procurement, capacity planning, logistics, process optimization, lean]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Operations & Supply Chain Leader | Vendor Governance, Forecasting & Process Scale
+    opening_summary: Operations manager focused on vendor SLA discipline, demand and capacity forecasting, and measurable workflow simplification across multi-site teams.
+    capability_themes: [vendor governance, demand and capacity planning, lean workflow design, executive variance reporting]
+    evidence_anchors: [Alpine Grid Energy vendor operations, Mile High Logistics planning initiatives]
+    evidence_keywords: [supply chain, vendor management, forecasting, process optimization, Alpine Grid Energy]
+    areas_to_deemphasize: [unsupported direct sales-quota claims]
+    weak_evidence_notes: [Verify spend volume and ERP platforms against your own history.]

@@ -1,0 +1,25 @@
+# Synthetic demo scoring config (100% fake values).
+
+weights:
+  technical_match: 25
+  compensation_fit: 20
+  location_fit: 15
+  clearance_leverage: 15
+  business_development: 10
+  strategic_career: 10
+  application_effort: 5
+
+targets:
+  w2_current_baseline: 180000
+  w2_min: 210000
+  w2_target: 245000
+  consulting_hourly_current_baseline: 135
+  consulting_hourly_min: 160
+  consulting_hourly_target: 220
+  technical_keyword_target: 8
+  business_keyword_target: 5
+  strategic_keyword_target: 6
+  strategic_category_target: 5
+  target_company_strategic_bonus: 15
+  compensation_range_uncertainty_penalty: 10
+  hard_gap_effort_penalty: 8

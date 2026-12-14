@@ -1,0 +1,26 @@
+# Synthetic commute and lifestyle preferences for Software & Data Engineering.
+
+scores:
+  remote: 98
+  very_short_onsite: 90
+  very_short_hybrid: 95
+  nearby_onsite: 80
+  nearby_hybrid: 88
+  moderate_onsite: 60
+  moderate_hybrid: 72
+  long_onsite: 35
+  long_hybrid: 50
+  distant_us: 20
+  relocation_required: 15
+  unknown: 55
+
+locations:
+  very_short: [Austin, Round Rock]
+  nearby: [Cedar Park, Pflugerville, Sunset Valley]
+  moderate: [Georgetown, San Marcos, Buda]
+  long: [San Antonio, Waco]
+  broad_region: [Texas]
+  distant_us: [New York, San Francisco, Boston]
+
+relocation_required_signals: [relocation required, must relocate, willing to relocate]
+relocation_support_signals: [relocation assistance available, relocation package available]

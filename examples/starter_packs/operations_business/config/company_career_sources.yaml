@@ -1,0 +1,20 @@
+schema_version: "1"
+
+companies:
+  - canonical_company_name: Alpine Grid Energy
+    aliases: [Alpine Grid]
+    official_careers_url: https://careers.alpine-grid.example/jobs
+    careers_domain: careers.alpine-grid.example
+    discovery_provider: lever
+    application_ats_provider: lever
+    provider_evidence_url: https://jobs.lever.co/alpinegriddemo
+    discovery_mode: structured_api
+    source_identifier: alpinegriddemo
+    source_policy_status: approved_structured_public
+    source_policy_notes: Fictional starter pack company for offline demonstration.
+    source_policy_reviewed_at: 2026-07-15
+    priority: high
+    enabled: true
+    location_filters: [Remote, Denver, Boulder]
+    domain_filters: [business operations, strategy, supply chain]
+    notes: Replace with real employers you want to track.

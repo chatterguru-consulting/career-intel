@@ -1,0 +1,78 @@
+schema_version: "1"
+pack_id: fintech_saas
+display_name: Cloud Infrastructure, Developer Tools & FinTech
+description: High-craft cloud networking, observability, serverless compute, productivity software, and modern financial platforms.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: Cloudflare
+    aliases: []
+    official_careers_url: https://www.cloudflare.com/careers/
+    mission_summary: Global edge network, zero-trust security, serverless Workers compute, and internet reliability infrastructure.
+    size_band: enterprise
+    remote_posture: hybrid
+    hub_metros: [Austin TX, San Francisco CA, Seattle WA, Washington DC, New York NY]
+    industry_tags: [edge networking, security, distributed systems, Rust, Go, cloud]
+    discovery_provider: greenhouse
+    source_identifier: cloudflare
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Datadog
+    aliases: []
+    official_careers_url: https://careers.datadoghq.com/
+    mission_summary: Cloud-scale monitoring, distributed tracing, log analytics, and security observability for engineering teams.
+    size_band: enterprise
+    remote_posture: hybrid
+    hub_metros: [New York NY, Boston MA, Denver CO, Seattle WA, San Francisco CA]
+    industry_tags: [observability, distributed systems, Go, Python, data platforms, security]
+    discovery_provider: greenhouse
+    source_identifier: datadog
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Tailscale
+    aliases: []
+    official_careers_url: https://tailscale.com/careers
+    mission_summary: Zero-config WireGuard mesh VPN and private networking software simplifying secure connectivity for teams.
+    size_band: startup
+    remote_posture: remote_first
+    hub_metros: [Remote US, Seattle WA, San Francisco CA]
+    industry_tags: [networking, security, Go, developer tools, distributed systems]
+    discovery_provider: greenhouse
+    source_identifier: tailscale
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Linear
+    aliases: [Linear Orbit]
+    official_careers_url: https://linear.app/careers
+    mission_summary: Purpose-built issue tracking, roadmapping, and product execution workspace for high-velocity software teams.
+    size_band: startup
+    remote_posture: remote_first
+    hub_metros: [Remote US, San Francisco CA]
+    industry_tags: [developer tools, product engineering, TypeScript, sync engines, SaaS]
+    discovery_provider: ashby
+    source_identifier: linear
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Modal
+    aliases: [Modal Labs]
+    official_careers_url: https://modal.com/careers
+    mission_summary: High-performance serverless cloud infrastructure for Python data pipelines, containers, and GPU workloads.
+    size_band: startup
+    remote_posture: hybrid
+    hub_metros: [New York NY, San Francisco CA, Remote US]
+    industry_tags: [serverless cloud, Python, Rust, GPU infrastructure, distributed systems]
+    discovery_provider: ashby
+    source_identifier: modal
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Mercury
+    aliases: [Mercury Technologies]
+    official_careers_url: https://mercury.com/jobs
+    mission_summary: Banking and financial workflow software for startups, growing businesses, and treasury operations.
+    size_band: midsize
+    remote_posture: remote_first
+    hub_metros: [San Francisco CA, New York NY, Remote US]
+    industry_tags: [fintech, payments, financial operations, backend engineering, risk]
+    discovery_provider: greenhouse
+    source_identifier: mercury
+    verification_status: catalog_seeded

@@ -1,0 +1,76 @@
+schema_version: "1"
+pack_id: robotics_autonomy
+display_name: Robotics, Autonomy & Simulation
+description: Autonomous aerial and maritime systems, robotics simulation platforms, medical delivery drones, and industrial robotics.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: Skydio
+    aliases: []
+    official_careers_url: https://www.skydio.com/careers
+    mission_summary: Autonomous computer-vision drones for infrastructure inspection, public safety, and defense operations.
+    size_band: midsize
+    remote_posture: hybrid
+    hub_metros: [San Mateo CA, San Francisco Bay Area CA, Remote US]
+    industry_tags: [drones, computer vision, autonomy, embedded systems, robotics]
+    discovery_provider: ashby
+    source_identifier: skydio
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Zipline
+    aliases: [Zipline International]
+    official_careers_url: https://www.flyzipline.com/careers
+    mission_summary: Autonomous electric logistics and medical-delivery aircraft operating at commercial scale globally.
+    size_band: growth
+    remote_posture: hybrid
+    hub_metros: [South San Francisco CA, Dallas TX, Salt Lake City UT]
+    industry_tags: [autonomous flight, robotics, aerospace, healthcare logistics, embedded software]
+    discovery_provider: greenhouse
+    source_identifier: flyzipline
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Applied Intuition
+    aliases: []
+    official_careers_url: https://www.appliedintuition.com/careers
+    mission_summary: Vehicle intelligence, physics simulation, and autonomy validation tooling for automotive, trucking, and defense platforms.
+    size_band: growth
+    remote_posture: onsite_primary
+    hub_metros: [Mountain View CA, Detroit MI, Washington DC, San Diego CA]
+    industry_tags: [simulation, autonomy, C++, perception, systems verification]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Saronic Technologies
+    aliases: [Saronic]
+    official_careers_url: https://www.saronic.com/careers
+    mission_summary: Autonomous surface vessels (ASVs) combining maritime naval architecture with real-time edge autonomy.
+    size_band: midsize
+    remote_posture: onsite_primary
+    hub_metros: [Austin TX, San Diego CA, Washington DC]
+    industry_tags: [maritime autonomy, robotics, embedded C++, RF comms, manufacturing]
+    discovery_provider: ashby
+    source_identifier: saronic
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Saildrone
+    aliases: []
+    official_careers_url: https://www.saildrone.com/careers
+    mission_summary: Wind- and solar-powered uncrewed surface vehicles collecting ocean mapping, climate, and maritime domain data.
+    size_band: startup
+    remote_posture: hybrid
+    hub_metros: [Alameda CA, San Francisco Bay Area CA]
+    industry_tags: [maritime autonomy, oceanography, sensors, embedded systems, climate data]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Agility Robotics
+    aliases: []
+    official_careers_url: https://agilityrobotics.com/careers
+    mission_summary: Bipedal humanoid robots (Digit) designed for warehouse, logistics, and manufacturing workflows.
+    size_band: startup
+    remote_posture: hybrid
+    hub_metros: [Corvallis OR, Salem OR, Pittsburgh PA, Palo Alto CA]
+    industry_tags: [humanoid robotics, controls, mechatronics, motion planning, manufacturing]
+    discovery_provider: greenhouse
+    source_identifier: agilityrobotics
+    verification_status: catalog_seeded

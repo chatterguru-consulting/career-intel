@@ -1,0 +1,30 @@
+# Synthetic starter scoring config for Operations, Strategy & Business.
+
+weights:
+  technical_match: 25
+  compensation_fit: 20
+  location_fit: 15
+  clearance_leverage: 0
+  business_development: 10
+  strategic_career: 25
+  application_effort: 5
+
+targets:
+  w2_current_baseline: 145000
+  w2_min: 160000
+  w2_target: 190000
+  consulting_hourly_current_baseline: 110
+  consulting_hourly_min: 130
+  consulting_hourly_target: 175
+  technical_keyword_target: 6
+  business_keyword_target: 4
+  strategic_keyword_target: 5
+  strategic_category_target: 4
+  target_company_strategic_bonus: 15
+  compensation_range_uncertainty_penalty: 10
+  hard_gap_effort_penalty: 8
+
+technical_keywords: [business operations, BizOps, strategy, KPI, operating plan, supply chain, vendor management, forecasting, SQL, BI, process optimization, program management, RevOps]
+location_keywords: [Remote, Denver, Boulder, Lakewood, Golden, Colorado]
+business_keywords: [advisory, fractional COO, consulting, strategy engagement, contract]
+strategic_keywords: [director, head of operations, chief of staff, strategy, operating model, transformation]

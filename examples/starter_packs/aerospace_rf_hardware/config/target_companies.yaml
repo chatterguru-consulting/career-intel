@@ -1,0 +1,14 @@
+# Synthetic target companies for Aerospace, RF & Hardware Systems.
+
+scoring:
+  strategic_bonus: 15
+
+target_companies:
+  profile_preferred: [Apex Sensor Systems, Meridian Space Labs, Northstar Avionics]
+  radar_rf: [Apex Sensor Systems]
+  space_satcom: [Meridian Space Labs]
+
+aliases:
+  Apex Sensor Systems: [Apex Sensors]
+  Meridian Space Labs: [Meridian Space]
+  Northstar Avionics: [Northstar]

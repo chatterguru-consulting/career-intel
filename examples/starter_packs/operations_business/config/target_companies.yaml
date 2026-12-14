@@ -1,0 +1,14 @@
+# Synthetic target companies for Operations, Strategy & Business.
+
+scoring:
+  strategic_bonus: 15
+
+target_companies:
+  profile_preferred: [Front Range Mobility, Alpine Grid Energy, Mile High Logistics]
+  climate_energy: [Alpine Grid Energy]
+  mobility_logistics: [Front Range Mobility, Mile High Logistics]
+
+aliases:
+  Front Range Mobility: [Front Range]
+  Alpine Grid Energy: [Alpine Grid]
+  Mile High Logistics: [Mile High]

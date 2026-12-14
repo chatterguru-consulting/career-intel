@@ -1,0 +1,26 @@
+# Synthetic commute and lifestyle preferences for Healthcare & Clinical Operations.
+
+scores:
+  remote: 96
+  very_short_onsite: 92
+  very_short_hybrid: 96
+  nearby_onsite: 82
+  nearby_hybrid: 88
+  moderate_onsite: 64
+  moderate_hybrid: 74
+  long_onsite: 40
+  long_hybrid: 52
+  distant_us: 20
+  relocation_required: 15
+  unknown: 55
+
+locations:
+  very_short: [Seattle, Bellevue]
+  nearby: [Redmond, Kirkland, Mercer Island]
+  moderate: [Renton, Bothell, Shoreline]
+  long: [Tacoma, Everett]
+  broad_region: [Washington]
+  distant_us: [Chicago, Boston, Dallas]
+
+relocation_required_signals: [relocation required, must relocate, willing to relocate]
+relocation_support_signals: [relocation assistance available, relocation package available]

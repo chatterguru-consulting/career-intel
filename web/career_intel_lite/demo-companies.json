@@ -1,0 +1,866 @@
+{
+  "schema_version": "1",
+  "generated_at": "2026-06-15T00:00:00Z",
+  "packs": [
+    {
+      "pack_id": "aerospace_defense",
+      "label": "Aerospace, Space & Defense Technology"
+    },
+    {
+      "pack_id": "climate_energy",
+      "label": "Climate Tech, Grid & Clean Energy"
+    },
+    {
+      "pack_id": "fintech_saas",
+      "label": "Cloud Infrastructure, Developer Tools & FinTech"
+    },
+    {
+      "pack_id": "healthtech",
+      "label": "HealthTech, Clinical Data & Biotech"
+    },
+    {
+      "pack_id": "national_labs_research",
+      "label": "National Laboratories & Research Institutes"
+    },
+    {
+      "pack_id": "robotics_autonomy",
+      "label": "Robotics, Autonomy & Simulation"
+    }
+  ],
+  "company_count": 36,
+  "companies": [
+    {
+      "company": "Anduril Industries",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "Autonomous defense systems, counter-UAS, Lattice command-and-control software, and sensor fusion hardware.",
+      "industry_tags": [
+        "defense tech",
+        "autonomy",
+        "sensors",
+        "RF",
+        "C2",
+        "aerospace"
+      ],
+      "size_band": "growth",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Costa Mesa CA",
+        "Seattle WA",
+        "Boston MA",
+        "Washington DC",
+        "Atlanta GA"
+      ],
+      "careers_url": "https://www.anduril.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Capella Space",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "Commercial synthetic aperture radar (SAR) satellite constellation delivering all-weather Earth imaging.",
+      "industry_tags": [
+        "SAR radar",
+        "RF",
+        "space systems",
+        "signal processing",
+        "satellite"
+      ],
+      "size_band": "startup",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Francisco CA",
+        "Louisville CO",
+        "Washington DC"
+      ],
+      "careers_url": "https://www.capellaspace.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Firefly Aerospace",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "Responsive orbital launch vehicles, lunar landers (Blue Ghost), and in-space orbital transfer vehicles.",
+      "industry_tags": [
+        "space launch",
+        "lunar lander",
+        "propulsion",
+        "avionics",
+        "aerospace"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Cedar Park TX",
+        "Austin TX",
+        "Washington DC"
+      ],
+      "careers_url": "https://fireflyspace.com/careers/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Planet Labs",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "Daily global Earth-observation satellite constellations and geospatial analytics platforms.",
+      "industry_tags": [
+        "earth observation",
+        "LEO satellites",
+        "geospatial",
+        "space ground systems"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Francisco CA",
+        "Washington DC",
+        "Remote US"
+      ],
+      "careers_url": "https://www.planet.com/company/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Rocket Lab",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "Small and medium orbital launch vehicles (Electron, Neutron), spacecraft platforms, and space systems components.",
+      "industry_tags": [
+        "space launch",
+        "spacecraft",
+        "avionics",
+        "propulsion",
+        "aerospace"
+      ],
+      "size_band": "growth",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Long Beach CA",
+        "Littleton CO",
+        "Wallops Island VA",
+        "Albuquerque NM"
+      ],
+      "careers_url": "https://www.rocketlabusa.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Shield AI",
+      "pack_id": "aerospace_defense",
+      "pack_label": "Aerospace, Space & Defense Technology",
+      "mission": "AI pilot autonomy software (Hivemind) and unmanned aircraft systems for defense and aviation missions.",
+      "industry_tags": [
+        "autonomy",
+        "aerospace",
+        "unmanned aircraft",
+        "defense tech",
+        "robotics"
+      ],
+      "size_band": "growth",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Diego CA",
+        "Dallas TX",
+        "Washington DC",
+        "Boston MA"
+      ],
+      "careers_url": "https://shield.ai/careers/",
+      "board_provider": "lever",
+      "board_ready": true
+    },
+    {
+      "company": "Commonwealth Fusion Systems",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "High-temperature superconducting magnets and compact tokamak fusion power plants aimed at commercial clean fusion energy.",
+      "industry_tags": [
+        "fusion energy",
+        "superconducting magnets",
+        "plasma physics",
+        "hardware",
+        "systems engineering"
+      ],
+      "size_band": "growth",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Devens MA",
+        "Boston MA"
+      ],
+      "careers_url": "https://cfs.energy/careers/",
+      "board_provider": "lever",
+      "board_ready": true
+    },
+    {
+      "company": "Crusoe",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "Climate-aligned AI cloud infrastructure powered by stranded clean energy, geothermal, and flare-gas mitigation.",
+      "industry_tags": [
+        "clean energy",
+        "cloud infrastructure",
+        "data centers",
+        "power engineering"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Denver CO",
+        "San Francisco CA",
+        "Austin TX",
+        "Remote US"
+      ],
+      "careers_url": "https://www.crusoe.ai/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Fervo Energy",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "Enhanced geothermal power plants providing 24/7 carbon-free baseload electricity using horizontal drilling and fiber-optic sensing.",
+      "industry_tags": [
+        "geothermal",
+        "clean energy",
+        "subsurface engineering",
+        "power systems"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Houston TX",
+        "Golden CO",
+        "Salt Lake City UT"
+      ],
+      "careers_url": "https://fervoenergy.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Form Energy",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "Multi-day iron-air battery storage systems engineered to enable a reliable, year-round renewable electric grid.",
+      "industry_tags": [
+        "grid storage",
+        "electrochemistry",
+        "hardware",
+        "energy systems",
+        "manufacturing"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Somerville MA",
+        "Berkeley CA",
+        "Weirton WV"
+      ],
+      "careers_url": "https://formenergy.com/careers/",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Redwood Materials",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "Domestic circular battery supply chain recycling lithium-ion batteries into battery-grade anode and cathode materials.",
+      "industry_tags": [
+        "battery recycling",
+        "materials science",
+        "chemical engineering",
+        "supply chain",
+        "manufacturing"
+      ],
+      "size_band": "growth",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Carson City NV",
+        "Reno NV",
+        "Charleston SC",
+        "San Francisco CA"
+      ],
+      "careers_url": "https://www.redwoodmaterials.com/join/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "SPAN",
+      "pack_id": "climate_energy",
+      "pack_label": "Climate Tech, Grid & Clean Energy",
+      "mission": "Smart residential electrical panels and home electrification controls for solar, EV charging, and battery backup.",
+      "industry_tags": [
+        "electrification",
+        "embedded firmware",
+        "IoT",
+        "power electronics",
+        "climate tech"
+      ],
+      "size_band": "startup",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Francisco CA",
+        "Remote US"
+      ],
+      "careers_url": "https://www.span.io/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Cloudflare",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "Global edge network, zero-trust security, serverless Workers compute, and internet reliability infrastructure.",
+      "industry_tags": [
+        "edge networking",
+        "security",
+        "distributed systems",
+        "Rust",
+        "Go",
+        "cloud"
+      ],
+      "size_band": "enterprise",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Austin TX",
+        "San Francisco CA",
+        "Seattle WA",
+        "Washington DC",
+        "New York NY"
+      ],
+      "careers_url": "https://www.cloudflare.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Datadog",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "Cloud-scale monitoring, distributed tracing, log analytics, and security observability for engineering teams.",
+      "industry_tags": [
+        "observability",
+        "distributed systems",
+        "Go",
+        "Python",
+        "data platforms",
+        "security"
+      ],
+      "size_band": "enterprise",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "New York NY",
+        "Boston MA",
+        "Denver CO",
+        "Seattle WA",
+        "San Francisco CA"
+      ],
+      "careers_url": "https://careers.datadoghq.com/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Linear",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "Purpose-built issue tracking, roadmapping, and product execution workspace for high-velocity software teams.",
+      "industry_tags": [
+        "developer tools",
+        "product engineering",
+        "TypeScript",
+        "sync engines",
+        "SaaS"
+      ],
+      "size_band": "startup",
+      "remote_posture": "remote_first",
+      "hub_metros": [
+        "Remote US",
+        "San Francisco CA"
+      ],
+      "careers_url": "https://linear.app/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Mercury",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "Banking and financial workflow software for startups, growing businesses, and treasury operations.",
+      "industry_tags": [
+        "fintech",
+        "payments",
+        "financial operations",
+        "backend engineering",
+        "risk"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "remote_first",
+      "hub_metros": [
+        "San Francisco CA",
+        "New York NY",
+        "Remote US"
+      ],
+      "careers_url": "https://mercury.com/jobs",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Modal",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "High-performance serverless cloud infrastructure for Python data pipelines, containers, and GPU workloads.",
+      "industry_tags": [
+        "serverless cloud",
+        "Python",
+        "Rust",
+        "GPU infrastructure",
+        "distributed systems"
+      ],
+      "size_band": "startup",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "New York NY",
+        "San Francisco CA",
+        "Remote US"
+      ],
+      "careers_url": "https://modal.com/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Tailscale",
+      "pack_id": "fintech_saas",
+      "pack_label": "Cloud Infrastructure, Developer Tools & FinTech",
+      "mission": "Zero-config WireGuard mesh VPN and private networking software simplifying secure connectivity for teams.",
+      "industry_tags": [
+        "networking",
+        "security",
+        "Go",
+        "developer tools",
+        "distributed systems"
+      ],
+      "size_band": "startup",
+      "remote_posture": "remote_first",
+      "hub_metros": [
+        "Remote US",
+        "Seattle WA",
+        "San Francisco CA"
+      ],
+      "careers_url": "https://tailscale.com/careers",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Color Health",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Virtual cancer care navigation, population-scale screening programs, and clinical infrastructure for employers and health systems.",
+      "industry_tags": [
+        "virtual care",
+        "clinical operations",
+        "population health",
+        "healthcare software"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "remote_first",
+      "hub_metros": [
+        "Burlingame CA",
+        "Remote US"
+      ],
+      "careers_url": "https://www.color.com/careers",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Devoted Health",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Technology-enabled Medicare Advantage health plan and integrated home/virtual care delivery for older adults.",
+      "industry_tags": [
+        "care delivery",
+        "clinical operations",
+        "Medicare",
+        "health systems",
+        "product engineering"
+      ],
+      "size_band": "growth",
+      "remote_posture": "remote_first",
+      "hub_metros": [
+        "Waltham MA",
+        "Remote US"
+      ],
+      "careers_url": "https://www.devoted.com/careers/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Flatiron Health",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Oncology EHR workflows, real-world clinical evidence, and clinical trial software serving cancer care providers.",
+      "industry_tags": [
+        "oncology",
+        "EHR",
+        "clinical informatics",
+        "real-world evidence",
+        "health data"
+      ],
+      "size_band": "growth",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "New York NY",
+        "Boston MA",
+        "Remote US"
+      ],
+      "careers_url": "https://flatiron.com/careers/",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Oura",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Wearable biometric sensing rings and preventive sleep, recovery, and cardiovascular health analytics.",
+      "industry_tags": [
+        "wearables",
+        "biometric sensors",
+        "signal processing",
+        "digital health",
+        "consumer hardware"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Francisco CA",
+        "San Diego CA",
+        "Remote US"
+      ],
+      "careers_url": "https://ouraring.com/careers",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Recursion",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Tech-enabled drug discovery combining automated wet-lab biology with large-scale phenomics and ML models.",
+      "industry_tags": [
+        "computational biology",
+        "drug discovery",
+        "lab automation",
+        "data science",
+        "healthtech"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Salt Lake City UT",
+        "Boston MA",
+        "San Francisco Bay Area CA"
+      ],
+      "careers_url": "https://www.recursion.com/careers",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Tempus",
+      "pack_id": "healthtech",
+      "pack_label": "HealthTech, Clinical Data & Biotech",
+      "mission": "Precision medicine combining genomic sequencing, clinical data pipelines, and oncology decision support.",
+      "industry_tags": [
+        "precision medicine",
+        "clinical data",
+        "bioinformatics",
+        "healthcare analytics",
+        "genomics"
+      ],
+      "size_band": "growth",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Chicago IL",
+        "New York NY",
+        "Raleigh-Durham NC",
+        "Remote US"
+      ],
+      "careers_url": "https://www.tempus.com/careers/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "University-affiliated research center advancing space exploration, air and missile defense, cyber, and health engineering.",
+      "industry_tags": [
+        "space exploration",
+        "systems engineering",
+        "radar",
+        "autonomy",
+        "UARC",
+        "applied research"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Laurel MD",
+        "Baltimore MD",
+        "Washington DC"
+      ],
+      "careers_url": "https://careers.jhuapl.edu/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Lawrence Livermore National Laboratory",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "Applied science and engineering laboratory spanning inertial confinement fusion, high-performance computing, and biosecurity.",
+      "industry_tags": [
+        "national lab",
+        "fusion",
+        "HPC",
+        "optics",
+        "simulation",
+        "physics"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Livermore CA",
+        "San Francisco Bay Area CA"
+      ],
+      "careers_url": "https://www.llnl.gov/join-our-team/careers",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "MIT Lincoln Laboratory",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "Federally funded research center focused on advanced sensors, radar, RF, cyber, space, and autonomous systems prototyping.",
+      "industry_tags": [
+        "radar",
+        "RF",
+        "signal processing",
+        "space systems",
+        "FFRDC",
+        "applied research"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Lexington MA",
+        "Boston MA"
+      ],
+      "careers_url": "https://careers.ll.mit.edu/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Oak Ridge National Laboratory",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "U.S. Department of Energy science and energy laboratory leading exascale supercomputing, neutron science, and materials R&D.",
+      "industry_tags": [
+        "national lab",
+        "supercomputing",
+        "HPC",
+        "materials science",
+        "clean energy",
+        "nuclear"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Oak Ridge TN",
+        "Knoxville TN"
+      ],
+      "careers_url": "https://jobs.ornl.gov/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Pacific Northwest National Laboratory",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "National laboratory conducting research in grid modernization, chemistry, environmental science, and cybersecurity.",
+      "industry_tags": [
+        "national lab",
+        "grid modernization",
+        "data science",
+        "cybersecurity",
+        "chemistry"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Richland WA",
+        "Seattle WA"
+      ],
+      "careers_url": "https://www.pnnl.gov/careers",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Sandia National Laboratories",
+      "pack_id": "national_labs_research",
+      "pack_label": "National Laboratories & Research Institutes",
+      "mission": "Multidisciplinary engineering laboratory supporting national security, microelectronics, energy resilience, and computational science.",
+      "industry_tags": [
+        "national lab",
+        "microelectronics",
+        "modeling and simulation",
+        "energy",
+        "systems engineering"
+      ],
+      "size_band": "research_lab",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Albuquerque NM",
+        "Livermore CA"
+      ],
+      "careers_url": "https://www.sandia.gov/careers/",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Agility Robotics",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Bipedal humanoid robots (Digit) designed for warehouse, logistics, and manufacturing workflows.",
+      "industry_tags": [
+        "humanoid robotics",
+        "controls",
+        "mechatronics",
+        "motion planning",
+        "manufacturing"
+      ],
+      "size_band": "startup",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Corvallis OR",
+        "Salem OR",
+        "Pittsburgh PA",
+        "Palo Alto CA"
+      ],
+      "careers_url": "https://agilityrobotics.com/careers",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    },
+    {
+      "company": "Applied Intuition",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Vehicle intelligence, physics simulation, and autonomy validation tooling for automotive, trucking, and defense platforms.",
+      "industry_tags": [
+        "simulation",
+        "autonomy",
+        "C++",
+        "perception",
+        "systems verification"
+      ],
+      "size_band": "growth",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Mountain View CA",
+        "Detroit MI",
+        "Washington DC",
+        "San Diego CA"
+      ],
+      "careers_url": "https://www.appliedintuition.com/careers",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Saildrone",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Wind- and solar-powered uncrewed surface vehicles collecting ocean mapping, climate, and maritime domain data.",
+      "industry_tags": [
+        "maritime autonomy",
+        "oceanography",
+        "sensors",
+        "embedded systems",
+        "climate data"
+      ],
+      "size_band": "startup",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "Alameda CA",
+        "San Francisco Bay Area CA"
+      ],
+      "careers_url": "https://www.saildrone.com/careers",
+      "board_provider": "custom_careers_page",
+      "board_ready": false
+    },
+    {
+      "company": "Saronic Technologies",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Autonomous surface vessels (ASVs) combining maritime naval architecture with real-time edge autonomy.",
+      "industry_tags": [
+        "maritime autonomy",
+        "robotics",
+        "embedded C++",
+        "RF comms",
+        "manufacturing"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "onsite_primary",
+      "hub_metros": [
+        "Austin TX",
+        "San Diego CA",
+        "Washington DC"
+      ],
+      "careers_url": "https://www.saronic.com/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Skydio",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Autonomous computer-vision drones for infrastructure inspection, public safety, and defense operations.",
+      "industry_tags": [
+        "drones",
+        "computer vision",
+        "autonomy",
+        "embedded systems",
+        "robotics"
+      ],
+      "size_band": "midsize",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "San Mateo CA",
+        "San Francisco Bay Area CA",
+        "Remote US"
+      ],
+      "careers_url": "https://www.skydio.com/careers",
+      "board_provider": "ashby",
+      "board_ready": true
+    },
+    {
+      "company": "Zipline",
+      "pack_id": "robotics_autonomy",
+      "pack_label": "Robotics, Autonomy & Simulation",
+      "mission": "Autonomous electric logistics and medical-delivery aircraft operating at commercial scale globally.",
+      "industry_tags": [
+        "autonomous flight",
+        "robotics",
+        "aerospace",
+        "healthcare logistics",
+        "embedded software"
+      ],
+      "size_band": "growth",
+      "remote_posture": "hybrid",
+      "hub_metros": [
+        "South San Francisco CA",
+        "Dallas TX",
+        "Salt Lake City UT"
+      ],
+      "careers_url": "https://www.flyzipline.com/careers",
+      "board_provider": "greenhouse",
+      "board_ready": true
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Blank target companies template. Add employers you want to prioritize.
+
+scoring:
+  strategic_bonus: 10
+
+target_companies:
+  profile_preferred: []
+
+aliases: {}

@@ -1,0 +1,28 @@
+# Synthetic resume tailoring angles for Healthcare & Clinical Operations.
+
+angles:
+  clinical_operations:
+    display_name: Clinical Operations & Care Delivery Leadership
+    opportunity_keywords: [clinical operations, ambulatory, care coordination, patient safety, quality, staffing, director, manager]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Clinical Operations Leader | Multi-Site Care Delivery | Quality & Patient Safety
+    opening_summary: Healthcare operations leader experienced in multi-site ambulatory workflows, care-coordination programs, clinical governance, and accreditation readiness.
+    capability_themes: [multi-site clinical operations, care-coordination delivery, quality and patient-safety governance, clinician change management]
+    evidence_anchors: [Cascade Health Partners ambulatory operations leadership, Puget Sound Care Systems quality scorecards]
+    evidence_keywords: [clinical operations, ambulatory, care coordination, patient safety, Cascade Health Partners]
+    areas_to_deemphasize: [unsupported direct bedside scope if applying to non-clinical admin roles]
+    weak_evidence_notes: [Verify active licensure and facility metrics against your own career history.]
+
+  clinical_informatics:
+    display_name: Clinical Informatics & EHR Optimization
+    opportunity_keywords: [clinical informatics, EHR, FHIR, HL7, interoperability, clinical workflow, decision support, analytics]
+    relevant_opportunity_types: [W-2 job, 1099 contract, unknown]
+    preferred_contact_profile: personal_career
+    suggested_headline: Clinical Informatics Specialist | EHR Workflow Optimization & Care Interoperability
+    opening_summary: Clinical informatics leader bridging front-line clinicians and health-IT teams to improve EHR usability, HL7/FHIR data exchange, and clinical quality reporting.
+    capability_themes: [EHR workflow redesign, clinician adoption and training, HL7/FHIR interoperability, clinical quality analytics]
+    evidence_anchors: [Evergreen Clinical Informatics EHR optimization, Cascade Health Partners decision-support rollouts]
+    evidence_keywords: [EHR, clinical informatics, FHIR, HL7, workflow, Evergreen Clinical Informatics]
+    areas_to_deemphasize: [unsupported software-engineering backend coding claims]
+    weak_evidence_notes: [Confirm exact EHR vendor certifications before external use.]

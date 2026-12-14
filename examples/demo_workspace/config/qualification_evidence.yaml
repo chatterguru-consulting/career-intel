@@ -1,0 +1,421 @@
+# Synthetic demo qualification evidence catalog (100% fake persona).
+
+schema_version: "1"
+
+capabilities:
+  - id: engineering_education
+    display_name: Engineering education
+    evidence_state: evidence_found
+    match_terms:
+      - bachelor's degree
+      - bachelor’s degree
+      - bachelors degree
+      - bs degree
+      - b.s. degree
+      - master's degree
+      - master’s degree
+      - masters degree
+      - ms degree
+      - m.s. degree
+      - electrical engineering degree
+      - computer engineering degree
+      - engineering degree
+    evidence_anchors:
+      - "MASTER_RESUME: Education — M.S. Electrical Engineering and B.S. degrees in Computer Engineering and Electrical Engineering (State Polytechnic University)."
+    cautions:
+      - Verify exact degree discipline and accreditation rules.
+
+  - id: radar_tracking
+    display_name: Radar, detection, and tracking
+    evidence_state: evidence_found
+    match_terms:
+      - radar
+      - detection
+      - tracking
+      - sensor performance
+      - seeker
+      - waveform selection
+      - detector performance
+      - tracker performance
+      - search and track
+      - radar performance analysis
+      - radar performance tooling
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — radar algorithms, detection/tracking performance, sensor modeling, and performance analysis."
+      - "MASTER_RESUME: Radar / RF / EW — ownership/leadership of radar performance-analysis tooling covering search/track beam behavior, waveform selection, detector performance, and tracker performance."
+      - "resume_angles: Radar Algorithms / Phased Array — Apex Sensor Systems and Summit RF Works demo anchors."
+    cautions:
+      - Exact algorithm and hardware-ownership depth still require review.
+
+  - id: aesa_phased_array
+    display_name: AESA, phased array, beam steering, and array calibration
+    evidence_state: evidence_found
+    match_terms:
+      - aesa
+      - active electronically scanned array
+      - phased array
+      - phased-array
+      - beam steering
+      - beamforming
+      - beam pattern
+      - beam-pattern
+      - array calibration
+      - g/t
+      - gain-to-noise-temperature
+      - phased array performance
+    evidence_anchors:
+      - "MASTER_RESUME: Radar / RF / EW — AESA/phased-array modeling and analysis, beam-pattern analysis, beam steering, generic array calibration, and G/T assessment."
+      - "resume_angles: Radar Algorithms / Phased Array — synthetic phased-array and beam-behavior demo evidence."
+    cautions:
+      - Keep phased-array and calibration claims generic and verified against real history.
+
+  - id: sdr_receiver_architecture
+    display_name: Software-defined radio and receiver architectures
+    evidence_state: evidence_found
+    match_terms:
+      - sdr
+      - software-defined radio
+      - software defined radio
+      - receiver architecture
+      - receiver architectures
+      - rf receiver
+      - digital receiver
+    evidence_anchors:
+      - "MASTER_RESUME: Radar / RF / EW — software-defined radio (SDR) and RF/digital receiver architectures."
+      - "resume_angles: RF / EW / Electronic Protection — demo SDR and receiver-architecture evidence."
+    cautions:
+      - Verify exact RF band and hardware-design ownership before external claims.
+
+  - id: hfss_em_simulation
+    display_name: HFSS and electromagnetic simulation analysis
+    evidence_state: evidence_found
+    match_terms:
+      - hfss
+      - ansys hfss
+      - electromagnetic simulation
+      - em simulation
+      - antenna simulation
+    evidence_anchors:
+      - "MASTER_RESUME: Tools, Languages, and Methods — HFSS proficiency, especially analysis and interpretation of electromagnetic simulation output."
+      - "PROFILE: Strongest Domains — HFSS simulation output analysis and interpretation."
+    cautions:
+      - Demo evidence emphasizes simulation-output analysis and interpretation.
+
+  - id: advanced_tracking_implementation
+    display_name: Advanced tracking implementation
+    evidence_state: partial_evidence
+    match_terms:
+      - jpda
+      - joint probabilistic data association
+      - mht
+      - multiple hypothesis tracking
+      - production tracking software
+    evidence_anchors:
+      - "MASTER_RESUME: Radar / RF / EW — detection, tracking, gating, measurement screening, modeling, and performance analysis."
+    cautions:
+      - General tracking evidence does not establish production JPDA, MHT, or equivalent implementation depth.
+
+  - id: rf_ew
+    display_name: RF and electronic warfare
+    evidence_state: evidence_found
+    match_terms:
+      - rf
+      - rf systems
+      - radio frequency
+      - electronic warfare
+      - electronic protection
+      - ew systems
+      - sigint
+      - spectrum
+      - anti-jam
+      - datalink
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — RF systems, EW/electronic protection, datalinks, modeling, and integration."
+      - "resume_angles: RF / EW / Electronic Protection — Northstar Avionics and Summit RF Works demo anchors."
+    cautions:
+      - Keep waveform, threat, and technique details generic and public-safe.
+
+  - id: satcom_space
+    display_name: SATCOM and space ground systems
+    evidence_state: evidence_found
+    match_terms:
+      - satcom
+      - muos
+      - satellite communications
+      - space ground systems
+      - ground systems
+      - sda
+      - leo
+      - space domain awareness
+      - space situational awareness
+      - link budget
+    evidence_anchors:
+      - "MASTER_RESUME: SATCOM / SDA / Space Systems — satellite ground systems, link-budget trades, LEO mission processing, tracking, and coverage prototyping."
+      - "resume_angles: SATCOM / SDA / Space Ground Systems — Meridian Space Labs demo anchors."
+    cautions:
+      - Ground-system evidence does not establish spacecraft-bus or flight-operations ownership.
+
+  - id: spacecraft_bus_launch
+    display_name: Spacecraft bus, launch, or flight operations
+    evidence_state: partial_evidence
+    match_terms:
+      - spacecraft bus
+      - satellite bus
+      - launch operations
+      - launch campaign
+      - flight operations
+      - mission operations
+      - on-orbit operations
+    evidence_anchors:
+      - "MASTER_RESUME: SATCOM / SDA / Space Systems — space ground-system, RF payload-concept, and mission-processing evidence."
+    cautions:
+      - Adjacent space-domain evidence does not establish spacecraft-bus or on-orbit operations ownership.
+
+  - id: systems_architecture
+    display_name: Systems engineering and architecture
+    evidence_state: evidence_found
+    match_terms:
+      - systems engineering
+      - system architecture
+      - systems architecture
+      - end-to-end architecture
+      - radar architecture
+      - ew architecture
+      - communications architecture
+      - rf architecture
+      - system performance analysis
+      - chief engineer
+      - lead system architect
+      - requirements development
+      - requirements management
+      - interface definition
+      - technical baseline
+    evidence_anchors:
+      - "MASTER_RESUME: Systems Engineering / MBSE — requirements, architecture, interfaces, verification planning, and technical baseline decisions."
+      - "MASTER_RESUME: Core Positioning — end-to-end radar/EW/communications architecture across hardware, firmware, software, algorithms, and system performance analysis."
+      - "resume_angles: Systems Engineering / MBSE / Chief Engineer — Northstar Avionics and Apex Sensor Systems demo anchors."
+    cautions:
+      - Evidence supports technical leadership; formal chief-engineer title requires exact review.
+
+  - id: mbse_sysml
+    display_name: MBSE and SysML
+    evidence_state: evidence_found
+    match_terms:
+      - mbse
+      - sysml
+      - model-based systems engineering
+      - digital engineering
+      - doors
+    evidence_anchors:
+      - "MASTER_RESUME: Systems Engineering / MBSE — MBSE, SysML, DOORS, model reuse, requirements communication, and verification support."
+    cautions:
+      - Verify required tool version or certification depth.
+
+  - id: modeling_simulation
+    display_name: Engineering modeling and simulation
+    evidence_state: evidence_found
+    match_terms:
+      - modeling and simulation
+      - modelling and simulation
+      - simulation
+      - digital twin
+      - performance modeling
+      - engineering analysis
+      - design of experiments
+    evidence_anchors:
+      - "MASTER_RESUME: Core Positioning — radar/RF/EW, communications, sensor, and performance modeling and simulation."
+      - "resume_angles: Engineering Modeling / Simulation / Technical Prototyping — Summit RF Works and Meridian Space Labs demo anchors."
+    cautions:
+      - Match the exact requested domain and fidelity.
+
+  - id: matlab
+    display_name: MATLAB
+    evidence_state: evidence_found
+    match_terms:
+      - matlab
+    evidence_anchors:
+      - "MASTER_RESUME: Tools, Languages, and Methods — MATLAB signal/image processing, tracking, radiometry, DOE, and communications modeling."
+    cautions:
+      - Verify any specialized toolbox or production-code requirement.
+
+  - id: python
+    display_name: Python
+    evidence_state: evidence_found
+    match_terms:
+      - python
+    evidence_anchors:
+      - "MASTER_RESUME: Tools, Languages, and Methods — Python analysis, modeling, automation, tooling, and data processing."
+    cautions:
+      - Analysis and tooling evidence does not automatically establish large production-service ownership.
+
+  - id: cpp
+    display_name: C++ technical software
+    evidence_state: partial_evidence
+    match_terms:
+      - c++
+      - modern c++
+      - embedded c++
+    evidence_anchors:
+      - "MASTER_RESUME: Tools, Languages, and Methods — C++ simulations, embedded/software interfaces, integration/test, and verification."
+    cautions:
+      - Verify modern-language version, production codebase scale, and recency.
+
+  - id: production_software
+    display_name: Production software delivery
+    evidence_state: partial_evidence
+    match_terms:
+      - production software
+      - software development lifecycle
+      - software architecture
+      - ci/cd
+      - continuous integration
+      - large codebase
+    evidence_anchors:
+      - "MASTER_RESUME: Tools and experience — technical prototyping, C++ interfaces/simulation, Python tooling, automated test, integration, and verification."
+    cautions:
+      - Engineering software and automation evidence does not establish full product-stack ownership.
+
+  - id: integration_verification
+    display_name: Integration, verification, and validation
+    evidence_state: evidence_found
+    match_terms:
+      - integration and test
+      - integration test
+      - verification
+      - validation
+      - v&v
+      - test planning
+      - test automation
+      - requirements verification
+    evidence_anchors:
+      - "MASTER_RESUME: Systems Engineering / MBSE — integration, verification planning, model-driven test vectors, and multidisciplinary execution."
+    cautions:
+      - Verify any required certification or flight-test authority.
+
+  - id: technical_leadership
+    display_name: Technical leadership
+    evidence_state: evidence_found
+    match_terms:
+      - technical leadership
+      - lead engineer
+      - technical lead
+      - mentor engineers
+      - mentoring engineers
+      - multidisciplinary team
+      - cross-functional team
+    evidence_anchors:
+      - "MASTER_RESUME: Leadership / Business Development — small multidisciplinary team leadership, mentoring, proposals, and stakeholder decisions."
+    cautions:
+      - Technical leadership is distinct from formal people-management authority.
+
+  - id: people_management
+    display_name: Formal people management
+    evidence_state: partial_evidence
+    match_terms:
+      - people manager
+      - direct reports
+      - personnel management
+      - performance reviews
+      - hire and manage
+      - hiring manager
+      - management experience
+    evidence_anchors:
+      - "MASTER_RESUME: Leadership / Business Development — mentoring and small multidisciplinary technical-team leadership."
+    cautions:
+      - Demo evidence does not establish formal direct-report, hiring, or performance-review authority.
+
+  - id: cost_schedule_authority
+    display_name: Cost, schedule, and program authority
+    evidence_state: partial_evidence
+    match_terms:
+      - cost and schedule
+      - cost/schedule
+      - budget responsibility
+      - budget authority
+      - earned value
+      - evms
+      - program management
+      - program manager
+    evidence_anchors:
+      - "MASTER_RESUME: Northstar Avionics demo experience — work breakdown, scheduling, tasking, and technical execution support."
+    cautions:
+      - Supporting cost/schedule discipline does not establish formal budget or EVMS authority.
+
+  - id: hardware_production
+    display_name: Hardware production and manufacturability
+    evidence_state: partial_evidence
+    match_terms:
+      - manufacturing readiness
+      - production readiness
+      - manufacturability
+      - factory test
+      - hardware production
+      - production test
+      - factory calibration
+      - production calibration
+    evidence_anchors:
+      - "MASTER_RESUME: Summit RF Works demo experience — production calibration, manufacturability improvement, DOE, and factory support."
+    cautions:
+      - Verify requested hardware ownership level and recency.
+
+  - id: proposal_capture
+    display_name: Proposal and capture support
+    evidence_state: evidence_found
+    match_terms:
+      - proposal development
+      - proposal writing
+      - technical volume
+      - capture support
+      - business development
+      - rfi
+      - rfp
+    evidence_anchors:
+      - "MASTER_RESUME: Leadership / Business Development — proposal, technical-volume, capture, and stakeholder-support themes."
+    cautions:
+      - Verify exact role, authority, and approved quantitative claims before external use.
+
+  - id: us_citizenship
+    display_name: U.S. citizenship
+    evidence_state: evidence_found
+    match_terms:
+      - u.s. citizen
+      - us citizen
+      - united states citizen
+      - u.s. citizenship
+      - us citizenship
+      - u.s. person
+      - us person
+    evidence_anchors:
+      - "MASTER_RESUME: Citizenship / Clearance — U.S. citizen (synthetic demo)."
+    cautions:
+      - Keep citizenship distinct from clearance status and export-control definitions.
+
+  - id: clearance_current_status
+    display_name: Clearance or polygraph status
+    evidence_state: verification_required
+    match_terms:
+      - security clearance
+      - active secret
+      - secret clearance
+      - top secret
+      - ts/sci
+      - ts sci
+      - polygraph
+      - public trust
+      - clearance eligibility
+    evidence_anchors:
+      - "MASTER_RESUME: Citizenship / Clearance — exact clearance status requires human review."
+      - "PROFILE: clearance must not be claimed from profile signals alone."
+    cautions:
+      - Confirm exact current level, investigation, and access before relying on this requirement.
+
+  - id: quantified_experience
+    display_name: Quantified years in the requested scope
+    evidence_state: verification_required
+    match_terms:
+      - years of experience
+      - years' experience
+    evidence_anchors:
+      - "MASTER_RESUME: Executive / Professional Summary — 18+ years of engineering experience overall (synthetic demo)."
+    cautions:
+      - Overall career duration does not prove the requested years in one specific tool or domain.

@@ -1,0 +1,30 @@
+# Neutral blank scoring template. Replace targets and keywords with your own criteria.
+
+weights:
+  technical_match: 30
+  compensation_fit: 20
+  location_fit: 20
+  clearance_leverage: 0
+  business_development: 5
+  strategic_career: 20
+  application_effort: 5
+
+targets:
+  w2_current_baseline: 0
+  w2_min: 0
+  w2_target: 0
+  consulting_hourly_current_baseline: 0
+  consulting_hourly_min: 0
+  consulting_hourly_target: 0
+  technical_keyword_target: 5
+  business_keyword_target: 3
+  strategic_keyword_target: 4
+  strategic_category_target: 3
+  target_company_strategic_bonus: 10
+  compensation_range_uncertainty_penalty: 10
+  hard_gap_effort_penalty: 8
+
+technical_keywords: []
+location_keywords: [Remote]
+business_keywords: []
+strategic_keywords: []

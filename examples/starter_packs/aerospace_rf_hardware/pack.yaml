@@ -1,0 +1,7 @@
+schema_version: "1"
+pack_id: aerospace_rf_hardware
+display_name: Aerospace, RF & Hardware Systems
+summary: Radar, RF/EW, SATCOM, avionics, hardware test, and MBSE systems engineering starter workspace.
+audience: Principal and senior aerospace, RF, hardware, and defense/space systems engineers.
+sample_persona: Jordan Alvarez (fictional)
+has_sample_opportunities: true

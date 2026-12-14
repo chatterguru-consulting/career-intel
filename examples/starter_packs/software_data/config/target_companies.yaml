@@ -1,0 +1,14 @@
+# Synthetic target companies for Software & Data Engineering.
+
+scoring:
+  strategic_bonus: 15
+
+target_companies:
+  profile_preferred: [Cedar Cloud Systems, Barton Creek Data, Red River Telemetry]
+  cloud_infrastructure: [Cedar Cloud Systems, Red River Telemetry]
+  data_platforms: [Barton Creek Data]
+
+aliases:
+  Cedar Cloud Systems: [Cedar Cloud]
+  Barton Creek Data: [Barton Creek]
+  Red River Telemetry: [Red River]

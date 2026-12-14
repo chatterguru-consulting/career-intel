@@ -1,0 +1,76 @@
+schema_version: "1"
+pack_id: national_labs_research
+display_name: National Laboratories & Research Institutes
+description: Federally funded R&D centers (FFRDCs) and U.S. national laboratories advancing applied science, computing, energy, and security.
+upkeep_owner: Chatterguru Consulting LLC (Directory Maintenance)
+
+companies:
+  - canonical_company_name: MIT Lincoln Laboratory
+    aliases: [MIT LL]
+    official_careers_url: https://careers.ll.mit.edu/
+    mission_summary: Federally funded research center focused on advanced sensors, radar, RF, cyber, space, and autonomous systems prototyping.
+    size_band: research_lab
+    remote_posture: onsite_primary
+    hub_metros: [Lexington MA, Boston MA]
+    industry_tags: [radar, RF, signal processing, space systems, FFRDC, applied research]
+    discovery_provider: custom_careers_page
+    source_identifier: ""
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Johns Hopkins Applied Physics Laboratory
+    aliases: [JHU APL, APL]
+    official_careers_url: https://careers.jhuapl.edu/
+    mission_summary: University-affiliated research center advancing space exploration, air and missile defense, cyber, and health engineering.
+    size_band: research_lab
+    remote_posture: hybrid
+    hub_metros: [Laurel MD, Baltimore MD, Washington DC]
+    industry_tags: [space exploration, systems engineering, radar, autonomy, UARC, applied research]
+    discovery_provider: custom_careers_page
+    source_identifier: ""
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Sandia National Laboratories
+    aliases: [Sandia]
+    official_careers_url: https://www.sandia.gov/careers/
+    mission_summary: Multidisciplinary engineering laboratory supporting national security, microelectronics, energy resilience, and computational science.
+    size_band: research_lab
+    remote_posture: hybrid
+    hub_metros: [Albuquerque NM, Livermore CA]
+    industry_tags: [national lab, microelectronics, modeling and simulation, energy, systems engineering]
+    discovery_provider: custom_careers_page
+    source_identifier: ""
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Oak Ridge National Laboratory
+    aliases: [ORNL]
+    official_careers_url: https://jobs.ornl.gov/
+    mission_summary: U.S. Department of Energy science and energy laboratory leading exascale supercomputing, neutron science, and materials R&D.
+    size_band: research_lab
+    remote_posture: hybrid
+    hub_metros: [Oak Ridge TN, Knoxville TN]
+    industry_tags: [national lab, supercomputing, HPC, materials science, clean energy, nuclear]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Lawrence Livermore National Laboratory
+    aliases: [LLNL]
+    official_careers_url: https://www.llnl.gov/join-our-team/careers
+    mission_summary: Applied science and engineering laboratory spanning inertial confinement fusion, high-performance computing, and biosecurity.
+    size_band: research_lab
+    remote_posture: hybrid
+    hub_metros: [Livermore CA, San Francisco Bay Area CA]
+    industry_tags: [national lab, fusion, HPC, optics, simulation, physics]
+    discovery_provider: custom_careers_page
+    verification_status: catalog_seeded
+
+  - canonical_company_name: Pacific Northwest National Laboratory
+    aliases: [PNNL]
+    official_careers_url: https://www.pnnl.gov/careers
+    mission_summary: National laboratory conducting research in grid modernization, chemistry, environmental science, and cybersecurity.
+    size_band: research_lab
+    remote_posture: hybrid
+    hub_metros: [Richland WA, Seattle WA]
+    industry_tags: [national lab, grid modernization, data science, cybersecurity, chemistry]
+    discovery_provider: custom_careers_page
+    source_identifier: ""
+    verification_status: catalog_seeded

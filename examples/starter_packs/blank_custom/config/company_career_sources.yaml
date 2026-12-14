@@ -1,0 +1,20 @@
+schema_version: "1"
+
+companies:
+  - canonical_company_name: Example Employer Placeholder
+    aliases: []
+    official_careers_url: https://careers.example-employer.example/jobs
+    careers_domain: careers.example-employer.example
+    discovery_provider: unknown
+    application_ats_provider: unknown
+    provider_evidence_url: ""
+    discovery_mode: manual_only
+    source_identifier: ""
+    source_policy_status: disabled
+    source_policy_notes: Disabled placeholder entry; replace with your own target employers.
+    source_policy_reviewed_at: 2026-07-15
+    priority: watch
+    enabled: false
+    location_filters: [Remote]
+    domain_filters: []
+    notes: Disabled starter template placeholder.

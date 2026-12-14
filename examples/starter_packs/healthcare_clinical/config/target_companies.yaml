@@ -1,0 +1,14 @@
+# Synthetic target companies for Healthcare & Clinical Operations.
+
+scoring:
+  strategic_bonus: 15
+
+target_companies:
+  profile_preferred: [Cascade Health Partners, Puget Sound Care Systems, Evergreen Clinical Informatics]
+  care_delivery: [Cascade Health Partners, Puget Sound Care Systems]
+  health_informatics: [Evergreen Clinical Informatics]
+
+aliases:
+  Cascade Health Partners: [Cascade Health]
+  Puget Sound Care Systems: [Puget Sound Care]
+  Evergreen Clinical Informatics: [Evergreen Informatics]
