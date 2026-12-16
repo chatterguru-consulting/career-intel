@@ -110,7 +110,7 @@ def _candidate(
         source_policy="approved_structured_public",
         title=title,
         company=company,
-        location="Rockville, Maryland",
+        location="Oakridge, Maryland",
         work_model="Hybrid",
         compensation_text="$250,000 - $280,000",
         opportunity_type="W-2 job",

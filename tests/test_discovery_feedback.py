@@ -38,7 +38,7 @@ def _candidate(**overrides) -> DiscoveryCandidate:
         "source_policy": "approved_structured_public",
         "title": "Principal Radar RF Systems Engineer",
         "company": "Example Defense Systems",
-        "location": "Rockville, Maryland",
+        "location": "Oakridge, Maryland",
         "work_model": "Onsite",
         "compensation_text": "$250,000 - $280,000",
         "clearance_text": "Secret clearance required",

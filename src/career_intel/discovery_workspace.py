@@ -118,62 +118,9 @@ _US_STATE_ABBR_BY_NAME: dict[str, str] = {
     name: abbr for abbr, name in _US_STATE_NAMES_BY_ABBR.items()
 }
 
-# Fallback geography used only when callers omit an explicit profile/geography.
-_LEGACY_FALLBACK_GEOGRAPHY = GeographyProfile(
-    region_label="DMV",
-    home_zones=(),
-    nearby_zones=(
-        "Washington DC",
-        "District of Columbia",
-        "Rockville",
-        "Germantown",
-        "Bethesda",
-        "North Bethesda",
-        "Chevy Chase",
-        "Potomac",
-        "Gaithersburg",
-        "Derwood",
-        "Kensington",
-        "Silver Spring",
-        "Montgomery County",
-        "Arlington",
-        "Alexandria",
-    ),
-    moderate_zones=(
-        "Northern Virginia",
-        "Fairfax",
-        "Reston",
-        "Herndon",
-        "Chantilly",
-        "McLean",
-        "Tysons",
-        "Falls Church",
-        "Springfield",
-        "Vienna",
-        "Ashburn",
-        "Dulles",
-        "Leesburg",
-        "Sterling",
-        "Manassas",
-        "Quantico",
-        "Fort Belvoir",
-        "Loudoun County",
-        "Prince William County",
-        "Columbia",
-        "Laurel",
-        "Fulton",
-        "Maple Lawn",
-        "Annapolis Junction",
-        "Fort Meade",
-        "Greenbelt",
-        "College Park",
-        "Suitland",
-    ),
-    long_zones=("Baltimore", "Annapolis", "Frederick"),
-    broad_region_zones=("Maryland", "Virginia"),
-    target_states=("DC", "MD", "VA"),
-    remote_preference="open",
-)
+# Used when callers omit a profile/geography: no region is assumed, so on-site and
+# hybrid postings are "unclear" instead of local or distant to someone else's area.
+_NEUTRAL_FALLBACK_GEOGRAPHY = GeographyProfile(remote_preference="open")
 
 
 def normalize_geography_view(geography_view: str) -> str:
@@ -204,7 +151,7 @@ def _resolve_geography(
         return geography.geography
     if isinstance(geography, GeographyProfile):
         return geography
-    return _LEGACY_FALLBACK_GEOGRAPHY
+    return _NEUTRAL_FALLBACK_GEOGRAPHY
 
 
 def _effective_target_states(geo: GeographyProfile) -> frozenset[str]:

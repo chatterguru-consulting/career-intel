@@ -122,7 +122,7 @@ def test_w2_business_development_keywords_stay_in_career_section():
     text = """# W-2 Chief Engineer Business Development Role
 
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Salary: $260,000
 Clearance: Secret
@@ -167,7 +167,7 @@ def test_report_includes_manual_pilot_capture_fields():
 
 Title: Senior Radar Systems Engineer
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Salary: $240,000 - $280,000
 Clearance: Secret
@@ -208,7 +208,7 @@ def test_report_surfaces_calibration_mismatch_and_validation_queue():
 
 Title: Expired Deadline Role
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Salary: $240,000 - $280,000
 Clearance: Secret
@@ -241,7 +241,7 @@ def test_report_does_not_count_invalid_human_decision_as_mismatch():
 
 Title: Invalid Human Decision Role
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Salary: $240,000 - $280,000
 Clearance: Secret

@@ -52,7 +52,7 @@ max(40, max_results * 4)
 
 The parser requires a coherent public pagination summary and an exact matching number of server-rendered result rows. Duplicate paths, nonadvancing pagination, changing totals, malformed links, or inconsistent result counts cannot silently establish complete coverage.
 
-Within the bounded index, records matching both approved domain and DMV/remote hints are selected first. Domain-only and location-only records are interleaved next, followed by source-ordered fallback records. These hints improve recall under a result cap; they do not exclude unmatched jobs, assign a qualification score, or decide whether the user should apply.
+Within the bounded index, records matching both approved domain and location/remote hints are selected first. Domain-only and location-only records are interleaved next, followed by source-ordered fallback records. These hints improve recall under a result cap; they do not exclude unmatched jobs, assign a qualification score, or decide whether the user should apply.
 
 The adapter retrieves at most `max_results` public job details, sequentially. A detail failure is isolated to that posting, produces a concise warning, and makes coverage incomplete without discarding other valid candidates.
 

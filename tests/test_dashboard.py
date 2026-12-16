@@ -181,12 +181,16 @@ def test_queue_shortlist_and_feedback_lane_are_aggregated_without_private_notes(
 
 
 def test_opportunity_filters_and_sorts_are_deterministic(tmp_path):
+    (tmp_path / "config").mkdir()
+    (tmp_path / "config" / "career_preferences.yaml").write_text(
+        "locations:\n  very_short: [Oakridge]\n", encoding="utf-8"
+    )
     queue = DiscoveryQueue(tmp_path)
     queue.add_candidate(
         _candidate(
             "alpha-001",
             company="Alpha Systems",
-            location="Rockville, Maryland",
+            location="Oakridge, Maryland",
             work_model="Hybrid",
         )
     )
@@ -207,7 +211,7 @@ def test_opportunity_filters_and_sorts_are_deterministic(tmp_path):
         companies=["Alpha Systems"],
         queue_statuses=["new"],
         relevance_bands=["strong_match"],
-        location_query="rockville",
+        location_query="oakridge",
         work_models=["hybrid"],
         opportunity_lanes=["personal_career"],
         sort_by="company_asc",

@@ -24,7 +24,7 @@ Do not commit private local company-list files unless explicitly approved.
 
 - Strategic fit with radar, RF, EW, SATCOM, SDA, DSP, MBSE, or systems engineering.
 - Compensation upside versus current W-2 and contractor baselines.
-- Remote or DC / Maryland / Virginia fit.
+- Remote or home-region fit.
 - ChatterGuru business-development potential.
 - Conflict-of-interest or current-employer sensitivity.
 - Whether the opportunity is personal W-2, 1099, subcontracting, proposal support, or networking.

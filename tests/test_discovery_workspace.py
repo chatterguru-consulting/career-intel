@@ -9,7 +9,12 @@ from career_intel.discovery_workspace import (
     geography_view_labels,
     normalize_geography_view,
 )
+from career_intel.geography import get_regional_preset
 from career_intel.workspace_profile import GeographyProfile, WorkspaceProfile
+
+
+# No region is built in, so tests that need "local" name one explicitly.
+DC_METRO = get_regional_preset("dmv").geography
 
 
 def _row(
@@ -17,7 +22,7 @@ def _row(
     *,
     title=None,
     company="Example Defense Systems",
-    location="Rockville, Maryland",
+    location="Bethesda, Maryland",
     work_model="Hybrid",
     disposition="potential_new",
     fit_band="strong_match",
@@ -52,9 +57,9 @@ def _row(
     ("location", "work_model", "expected"),
     [
         ("San Francisco, California", "Remote", "remote"),
-        ("Rockville, Maryland", "Hybrid", "local"),
-        ("Chevy Chase, MD", "Onsite", "local"),
-        ("Fort Meade, MD", "Onsite", "local"),
+        ("Bethesda, Maryland", "Hybrid", "local"),
+        ("Silver Spring, MD", "Onsite", "local"),
+        ("Greenbelt, MD", "Onsite", "local"),
         ("Washington, D.C.", "On-site", "local"),
         ("District of Columbia", "Unknown", "local"),
         ("Reston, Virginia", "Hybrid", "local"),
@@ -86,7 +91,8 @@ def test_geography_classification_is_conservative(
 ):
     assert (
         classify_discovery_geography(
-            _row("candidate", location=location, work_model=work_model)
+            _row("candidate", location=location, work_model=work_model),
+            geography=DC_METRO,
         )
         == expected
     )
@@ -123,18 +129,21 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
     assert normalize_geography_view("dmv_only") == "local_only"
     assert normalize_geography_view("dmv_remote_unclear") == "local_remote_unclear"
 
-    assert [row.candidate_id for row in filter_discovery_candidate_previews(rows)] == [
+    assert [row.candidate_id for row in filter_discovery_candidate_previews(rows, geography=DC_METRO)] == [
         "local",
         "remote",
     ]
     assert [
         row.candidate_id
-        for row in filter_discovery_candidate_previews(rows, geography_view="dmv_remote")
+        for row in filter_discovery_candidate_previews(
+            rows, geography_view="dmv_remote", geography=DC_METRO
+        )
     ] == ["local", "remote"]
     assert [
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="remote_only",
         )
     ] == ["remote"]
@@ -142,6 +151,7 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="local_only",
         )
     ] == ["local"]
@@ -149,6 +159,7 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="dmv_only",
         )
     ] == ["local"]
@@ -156,6 +167,7 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="local_remote_unclear",
         )
     ] == ["local", "remote", "unclear"]
@@ -163,6 +175,7 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="dmv_remote_unclear",
         )
     ] == ["local", "remote", "unclear"]
@@ -170,6 +183,7 @@ def test_geography_views_default_to_local_and_remote_with_legacy_aliases():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             geography_view="all",
         )
     } == {"local", "remote", "unclear", "distant"}
@@ -255,6 +269,7 @@ def test_workspace_filters_keep_unknown_pay_and_evidence_unknown():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             minimum_annual_ceiling=290_000,
             sort_by="annual_ceiling_desc",
         )
@@ -263,6 +278,7 @@ def test_workspace_filters_keep_unknown_pay_and_evidence_unknown():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             known_annual_pay_only=True,
             sort_by="annual_ceiling_desc",
         )
@@ -276,6 +292,7 @@ def test_workspace_filters_keep_unknown_pay_and_evidence_unknown():
         row.candidate_id
         for row in filter_discovery_candidate_previews(
             rows,
+            geography=DC_METRO,
             maximum_unresolved_required=0,
         )
     ] == ["qualified-high", "unknown-pay"]
@@ -312,6 +329,7 @@ def test_workspace_fit_disposition_and_text_filters_are_deterministic():
 
     filtered = filter_discovery_candidate_previews(
         rows,
+        geography=DC_METRO,
         dispositions=("potential_new", "already_known"),
         fit_bands=("strong_match", "possible_match"),
         text_query="space",
@@ -346,3 +364,12 @@ def test_workspace_fit_disposition_and_text_filters_are_deterministic():
 def test_workspace_rejects_invalid_filters(kwargs, message):
     with pytest.raises(ValueError, match=message):
         filter_discovery_candidate_previews((_row("candidate"),), **kwargs)
+
+
+def test_no_region_is_assumed_when_none_is_configured():
+    assert classify_discovery_geography(_row("onsite", work_model="Onsite")) == "unclear"
+    assert (
+        classify_discovery_geography(_row("other", location="Austin, TX", work_model="Onsite"))
+        == "unclear"
+    )
+    assert classify_discovery_geography(_row("remote", work_model="Remote")) == "remote"

@@ -38,8 +38,8 @@ The structured commute preference result includes:
 ## Commute Tiers
 
 - `remote`: strongly positive for flexibility, but not automatically the maximum lifestyle score.
-- `very_short`: Rockville, Germantown, and similarly short local roles.
-- `nearby`: nearby Montgomery County locations such as Bethesda and North Bethesda.
+- `very_short`: your configured home towns and similarly short commutes.
+- `nearby`: towns you configure as close to home.
 - `moderate`: places that may be workable, especially with hybrid flexibility, but should not score like local roles.
 - `long`: daily onsite travel is a meaningful quality-of-life cost and needs compensating upside.
 - `relocation`: not preferred and requires no-brainer compensation, role-quality, and strategic upside. Relocation support is preserved as a human-review signal but does not erase the relocation-required flag.
@@ -49,7 +49,7 @@ The structured commute preference result includes:
 
 Remote work scores highly. Short-commute onsite or hybrid work can score even higher because meaningful in-person collaboration, workday structure, and closer technical relationships can be valuable when the commute is easy.
 
-Hybrid work becomes more valuable as commute burden increases. A DC or Northern Virginia hybrid role should score better than the same location full-time onsite, but broad `Maryland` or `Virginia` text should not be treated like Rockville or Germantown.
+Hybrid work becomes more valuable as commute burden increases. A hybrid role in a moderate-commute city should score better than the same location full-time onsite, but a whole state or region (`broad_region`) should not be treated like a configured home town. The engine ships no built-in places; every tier comes from the workspace.
 
 The model intentionally evaluates the explicit `Location` field for commute tiering. Company names, titles, and body text should not make a role look local merely because they mention a place name or an acronym such as `DC`.
 

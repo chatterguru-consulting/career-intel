@@ -26,7 +26,7 @@ def _preview_save_confirmation_app():
             disposition="potential_new",
             title=f"Radar Systems Engineer {index}",
             company="Example Defense",
-            location="Rockville, Maryland",
+            location="Oakridge, Maryland",
             work_model="Hybrid",
             compensation="Not stated",
             source_url=f"https://jobs.example/example-defense/{index}",
@@ -71,7 +71,7 @@ def _ranked_preview_app():
         disposition="potential_new",
         title="Principal Radar Systems Engineer",
         company="Example Defense",
-        location="Rockville, Maryland",
+        location="Oakridge, Maryland",
         work_model="Hybrid",
         compensation="$250,000 - $280,000",
         source_url="https://jobs.example/example-defense/fake-ranked",
@@ -156,7 +156,11 @@ def _official_job_intake_app(root):
     _render_add_official_job(Path(root))
 
 
-def _targeted_workspace_app():
+# Its configured home zone includes Oakridge.
+DEMO_WORKSPACE = str(Path(__file__).resolve().parents[1] / "examples" / "demo_workspace")
+
+
+def _targeted_workspace_app(root):
     from pathlib import Path
 
     from career_intel.discovery_preview import (
@@ -205,7 +209,7 @@ def _targeted_workspace_app():
         candidate(
             "dmv-high",
             title="Principal Radar Architect",
-            location="Rockville, Maryland",
+            location="Oakridge, Maryland",
             work_model="Hybrid",
             fit_band="strong_match",
             fit_score=94,
@@ -325,7 +329,7 @@ def _targeted_workspace_app():
         sources=sources,
         candidates=candidates,
     )
-    _render_discovery_preview_result(Path("."), preview)
+    _render_discovery_preview_result(Path(root), preview)
 
 
 def _find_jobs_controls_app():
@@ -596,7 +600,9 @@ def test_targeted_workspace_defaults_to_local_remote_and_compact_results():
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest
 
-    app = AppTest.from_function(_targeted_workspace_app).run(
+    app = AppTest.from_function(
+        _targeted_workspace_app, args=(DEMO_WORKSPACE,)
+    ).run(
         timeout=APP_TEST_TIMEOUT_SECONDS
     )
 
@@ -639,11 +645,29 @@ def test_targeted_workspace_defaults_to_local_remote_and_compact_results():
     )
 
 
+def test_find_jobs_shows_unclear_locations_until_a_region_is_configured(tmp_path):
+    pytest.importorskip("streamlit")
+    from streamlit.testing.v1 import AppTest
+
+    app = AppTest.from_function(_targeted_workspace_app, args=(str(tmp_path),)).run(
+        timeout=APP_TEST_TIMEOUT_SECONDS
+    )
+
+    assert not app.exception
+    assert (
+        app.selectbox(key="preview_geography_fake-targeted-workspace").value
+        == "local_remote_unclear"
+    )
+    assert "Principal Radar Architect" in set(app.dataframe[0].value["Title"])
+
+
 def test_targeted_workspace_location_and_salary_filters_are_immediate():
     pytest.importorskip("streamlit")
     from streamlit.testing.v1 import AppTest
 
-    app = AppTest.from_function(_targeted_workspace_app).run(
+    app = AppTest.from_function(
+        _targeted_workspace_app, args=(DEMO_WORKSPACE,)
+    ).run(
         timeout=APP_TEST_TIMEOUT_SECONDS
     )
     geography = app.selectbox(key="preview_geography_fake-targeted-workspace")

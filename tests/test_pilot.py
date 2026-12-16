@@ -11,7 +11,7 @@ def _opportunity(extra_fields: str = "", body: str = "Public-safe role text."):
 
 Title: Senior Radar Systems Engineer
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Salary: $240,000 - $280,000
 Clearance: Secret
@@ -78,7 +78,7 @@ def test_validation_flags_missing_and_possible_conflict_review():
         """# Public-Safe Role
 
 Company: Example
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Opportunity Type: W-2 job
 Source URL: https://example.com/job
@@ -127,7 +127,7 @@ def test_folder_default_type_requires_explicit_capture_type(tmp_path):
         """# Typed By Folder Only
 
 Company: Example
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Source URL: https://example.com/job
 Saved Date: 2026-07-05
@@ -151,7 +151,7 @@ def test_source_name_is_not_treated_as_invalid_source_url():
         """# Source Name Only
 
 Company: Example
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Opportunity Type: W-2 job
 Source: LinkedIn
@@ -167,7 +167,7 @@ Public-safe role text.
         """# Source URL
 
 Company: Example
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Opportunity Type: W-2 job
 Source URL: https://example.com/job
@@ -224,7 +224,7 @@ def test_validate_captures_cli_is_validation_only(tmp_path, monkeypatch):
         """# Valid Public Opportunity
 
 Company: Example
-Location: Germantown, Maryland
+Location: Oakridge, Maryland
 Remote: Hybrid
 Opportunity Type: W-2 job
 Source URL: https://example.com/job

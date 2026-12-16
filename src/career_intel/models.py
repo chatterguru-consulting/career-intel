@@ -105,6 +105,8 @@ class CommutePreferenceResult:
     matched_location_signals: List[str] = field(default_factory=list)
     reasons: List[str] = field(default_factory=list)
     human_review_notes: List[str] = field(default_factory=list)
+    # True when the only matches are whole states/regions from the user's config.
+    broad_location_only: bool = False
 
 
 @dataclass

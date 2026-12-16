@@ -49,13 +49,13 @@ Generic words appearing in a posting should not saturate the strategic score by 
 
 ## Distant Hybrid / Relocation Review
 
-The commute/lifestyle model now treats clearly nonlocal U.S. hybrid or onsite roles as distant/relocation-review cases for a Maryland-based user. Fully remote roles remain remote regardless of company headquarters.
+The commute/lifestyle model now treats clearly nonlocal U.S. hybrid or onsite roles as distant/relocation-review cases relative to the user's configured region. Fully remote roles remain remote regardless of company headquarters.
 
 This rule uses conservative configured location signals and does not call map APIs.
 
-## Fulton / Maple Lawn
+## Moderate Commute Zones
 
-Fulton and Maple Lawn are configured as moderate commute locations. They should not be treated as generic unknown Maryland, but they also should not score like Rockville or Germantown.
+Towns configured as moderate commutes should not be treated as a generic unknown state, but they also should not score like a configured home town.
 
 Hybrid work can improve the score relative to onsite work, consistent with the existing commute model.
 

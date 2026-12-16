@@ -31,7 +31,7 @@ def _candidate(**overrides) -> DiscoveryCandidate:
         "source_policy": "approved_structured_public",
         "title": "Principal Radar RF Systems Engineer",
         "company": "Example Defense Systems",
-        "location": "Rockville, Maryland",
+        "location": "Oakridge, Maryland",
         "work_model": "Onsite",
         "compensation_text": "$250,000 - $280,000",
         "clearance_text": "Secret clearance required",
@@ -51,7 +51,7 @@ def _add(queue: DiscoveryQueue, **overrides) -> DiscoveryCandidate:
     return queue.add_candidate(_candidate(**overrides))
 
 
-def test_principal_radar_rockville_ranks_above_foreign_general_bd(tmp_path):
+def test_principal_radar_oakridge_ranks_above_foreign_general_bd(tmp_path):
     queue = DiscoveryQueue(tmp_path)
     local_radar = _add(queue, source_external_id="radar-local")
     foreign_bd = _add(

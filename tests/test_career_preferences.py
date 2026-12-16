@@ -1,9 +1,32 @@
 from datetime import date
 from pathlib import Path
 
-from career_intel.career_preferences import load_career_preferences_config
-from career_intel.report import render_report
+from career_intel.career_preferences import DEFAULT_CAREER_PREFERENCES, load_career_preferences_config
+from career_intel.report import _has_specific_regional_signal, render_report
 from career_intel.score import default_config, location_score, parse_opportunity_text, score_opportunity
+
+
+# The engine ships no built-in places, so these tests supply their own region.
+REGION = {
+    "locations": {
+        "very_short": ["Oakridge"],
+        "nearby": ["Lakeside"],
+        "moderate": [
+            "Washington DC",
+            "District of Columbia",
+            "Northern Virginia",
+            "Columbia",
+            "Mill Creek",
+            "Riverdale",
+        ],
+        "broad_region": ["Maryland", "Virginia"],
+        "distant_us": ["San Francisco", "San Francisco Bay Area", "Seattle", "Colorado Springs"],
+    }
+}
+
+
+def _region_config():
+    return {**default_config(), "career_preferences": REGION}
 
 
 def _score(location: str, remote: str, body: str = "", opportunity_type: str = "W-2 job"):
@@ -21,7 +44,7 @@ simulation, leadership, and integration.
 {body}
 """
     opportunity = parse_opportunity_text(text, Path("fake_preference.md"))
-    return score_opportunity(opportunity, default_config())
+    return score_opportunity(opportunity, _region_config())
 
 
 def test_fully_remote_w2_role_gets_very_high_commute_lifestyle_score():
@@ -53,8 +76,8 @@ def test_committed_public_safe_preference_config_loads():
     assert "relocation assistance available" in config["relocation_support_signals"]
 
 
-def test_germantown_onsite_role_scores_highly_for_short_commute_collaboration():
-    scored = _score("Germantown, Maryland", "Onsite")
+def test_home_zone_onsite_role_scores_highly_for_short_commute_collaboration():
+    scored = _score("Oakridge, Maryland", "Onsite")
 
     assert scored.opportunity.remote_status == "on-site"
     assert scored.score.location_fit >= 95
@@ -62,8 +85,8 @@ def test_germantown_onsite_role_scores_highly_for_short_commute_collaboration():
     assert any("Very short commute" in reason for reason in scored.commute_preference.reasons)
 
 
-def test_nearby_montgomery_county_role_has_strong_score():
-    scored = _score("Bethesda, Maryland", "Onsite")
+def test_nearby_role_has_strong_score():
+    scored = _score("Lakeside, Maryland", "Onsite")
 
     assert 80 <= scored.score.location_fit < 90
     assert scored.commute_preference.commute_tier == "nearby"
@@ -91,9 +114,9 @@ def test_dotted_dc_normalizes_to_moderate_tier():
     assert washington_dotted_dc.score.location_fit == washington_dc.score.location_fit
 
 
-def test_broad_maryland_does_not_score_like_rockville_or_germantown():
+def test_broad_maryland_does_not_score_like_a_home_zone():
     broad = _score("Maryland", "Onsite")
-    local = _score("Germantown, Maryland", "Onsite")
+    local = _score("Oakridge, Maryland", "Onsite")
 
     assert broad.score.location_fit < local.score.location_fit
     assert broad.score.location_fit <= 60
@@ -103,7 +126,7 @@ def test_broad_maryland_does_not_score_like_rockville_or_germantown():
 def test_broad_virginia_and_northern_virginia_do_not_score_as_local():
     broad = _score("Virginia", "Onsite")
     northern = _score("Northern Virginia", "Onsite")
-    local = _score("Rockville, Maryland", "Onsite")
+    local = _score("Oakridge, Maryland", "Onsite")
 
     assert broad.score.location_fit < local.score.location_fit
     assert northern.score.location_fit < local.score.location_fit
@@ -131,7 +154,7 @@ def test_relocation_required_scores_low_with_human_review_note():
 
 
 def test_relocation_assistance_available_is_not_relocation_required():
-    scored = _score("Rockville, Maryland", "Onsite", "Relocation assistance available.")
+    scored = _score("Oakridge, Maryland", "Onsite", "Relocation assistance available.")
 
     assert scored.commute_preference.relocation_required is False
     assert scored.commute_preference.relocation_support_offered is True
@@ -162,7 +185,7 @@ def test_no_relocation_assistance_does_not_set_support_offered():
 
 
 def test_no_relocation_required_is_not_relocation_required():
-    scored = _score("Rockville, Maryland", "Onsite", "No relocation required for this position.")
+    scored = _score("Oakridge, Maryland", "Onsite", "No relocation required for this position.")
 
     assert scored.commute_preference.relocation_required is False
     assert scored.commute_preference.commute_tier == "very_short"
@@ -181,7 +204,7 @@ Opportunity Type: W-2 job
 Public-safe role for remote sensing algorithms, radar, RF, modeling, simulation, and systems engineering.
 """
     opportunity = parse_opportunity_text(text, Path("remote_sensing.md"))
-    scored = score_opportunity(opportunity, default_config())
+    scored = score_opportunity(opportunity, _region_config())
 
     assert scored.opportunity.remote_status == "unknown"
     assert scored.commute_preference.work_model == "unknown"
@@ -192,7 +215,7 @@ Public-safe role for remote sensing algorithms, radar, RF, modeling, simulation,
 def test_location_tiering_uses_explicit_location_not_company_or_body_text():
     text = """# DC Power Hardware Engineer
 
-Company: Rockville Systems
+Company: Oakridge Systems
 Location: Seattle, Washington
 Remote: Onsite
 Salary: $260,000
@@ -202,11 +225,11 @@ Opportunity Type: W-2 job
 Public-safe role mentioning DC power systems, radar, RF, modeling, simulation, and systems engineering.
 """
     opportunity = parse_opportunity_text(text, Path("seattle_hardware.md"))
-    scored = score_opportunity(opportunity, default_config())
+    scored = score_opportunity(opportunity, _region_config())
 
     assert scored.commute_preference.commute_tier == "distant"
     assert scored.score.location_fit <= 20
-    assert "Rockville" not in scored.commute_preference.matched_location_signals
+    assert "Oakridge" not in scored.commute_preference.matched_location_signals
     assert "Washington DC" not in scored.commute_preference.matched_location_signals
 
 
@@ -226,17 +249,17 @@ def test_distant_hybrid_and_onsite_require_relocation_review_but_remote_does_not
     assert unknown_hybrid.commute_preference.commute_tier == "unknown"
 
 
-def test_fulton_and_maple_lawn_are_moderate_not_generic_unknown_or_nearby():
-    fulton_onsite = _score("Fulton, Maryland", "Onsite")
-    fulton_hybrid = _score("Maple Lawn / Fulton, Maryland", "Hybrid")
-    gaithersburg_hybrid = _score("Gaithersburg, Maryland", "Hybrid")
-    rockville_onsite = _score("Rockville, Maryland", "Onsite")
+def test_configured_moderate_zones_are_moderate_not_generic_unknown_or_nearby():
+    mill_creek_onsite = _score("Mill Creek, Maryland", "Onsite")
+    mill_creek_hybrid = _score("Riverdale / Mill Creek, Maryland", "Hybrid")
+    lakeside_hybrid = _score("Lakeside, Maryland", "Hybrid")
+    oakridge_onsite = _score("Oakridge, Maryland", "Onsite")
 
-    assert fulton_onsite.commute_preference.commute_tier == "moderate"
-    assert fulton_onsite.score.location_fit < gaithersburg_hybrid.score.location_fit
-    assert fulton_onsite.score.location_fit < rockville_onsite.score.location_fit
-    assert fulton_hybrid.commute_preference.commute_tier == "moderate"
-    assert fulton_hybrid.score.location_fit > fulton_onsite.score.location_fit
+    assert mill_creek_onsite.commute_preference.commute_tier == "moderate"
+    assert mill_creek_onsite.score.location_fit < lakeside_hybrid.score.location_fit
+    assert mill_creek_onsite.score.location_fit < oakridge_onsite.score.location_fit
+    assert mill_creek_hybrid.commute_preference.commute_tier == "moderate"
+    assert mill_creek_hybrid.score.location_fit > mill_creek_onsite.score.location_fit
 
 
 def test_unknown_location_and_work_model_get_neutral_score_with_review_note():
@@ -264,7 +287,7 @@ def test_chatterguru_business_unknown_delivery_is_not_penalized_like_w2_commute(
 
 
 def test_report_includes_commute_lifestyle_score_and_rationale():
-    scored = _score("Bethesda, Maryland", "Hybrid")
+    scored = _score("Lakeside, Maryland", "Hybrid")
     report = render_report([scored], week="2026-W27", generated_date=date(2026, 7, 4))
 
     assert "Commute / lifestyle fit:" in report
@@ -279,4 +302,30 @@ def test_backward_compatibility_location_fit_field_and_function_remain_available
     scored = _score("Remote", "Remote")
 
     assert hasattr(scored.score, "location_fit")
-    assert location_score(scored.opportunity, default_config()) == scored.score.location_fit
+    assert location_score(scored.opportunity, _region_config()) == scored.score.location_fit
+
+
+def test_defaults_contain_no_built_in_places():
+    assert not any(DEFAULT_CAREER_PREFERENCES["locations"].values())
+    assert default_config()["location_keywords"] == ["remote"]
+    for location in ("Oakridge, Maryland", "Austin, Texas"):
+        opportunity = _score(location, "Onsite").opportunity
+        unconfigured = score_opportunity(opportunity, default_config())
+        assert unconfigured.commute_preference.commute_tier == "unknown"
+        assert unconfigured.commute_preference.matched_location_signals == []
+
+
+def test_best_regional_ignores_whole_state_matches_from_the_users_own_config():
+    config = {
+        **default_config(),
+        "career_preferences": {
+            "locations": {"very_short": ["Austin"], "broad_region": ["Texas"]}
+        },
+    }
+
+    def scored(location):
+        return score_opportunity(_score(location, "Remote").opportunity, config)
+
+    assert _has_specific_regional_signal(scored("Texas")) is False
+    assert _has_specific_regional_signal(scored("Austin, Texas")) is True
+    assert _has_specific_regional_signal(scored("Ohio")) is False
