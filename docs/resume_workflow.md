@@ -2,7 +2,7 @@
 
 This repository keeps one intentional master resume source for future tailoring and keeps historical resume variants private.
 
-## Committed Files
+## Reviewed Source Files (Private Workspace)
 
 - `resumes/source/*Master_Resume.docx`: optional Word master resume source generated from the markdown mirror.
 - `resumes/source/MASTER_RESUME.md`: diffable master resume source for review and Codex edits.
@@ -49,7 +49,7 @@ The master resume is intentionally comprehensive. It is not meant to be submitte
 
 The private inventory lives at `data/profile/private/resume_inventory.private.md`. It may list historical filenames and source signals, but it must remain ignored. Use it to decide which historical variants are stale, duplicate, specialized, or useful for source material.
 
-Before committing any new resume source:
+Before adding any new resume source to your workspace:
 
 1. Run `git status --short --ignored data/profile resumes reports`.
 2. Confirm only intentional files under `resumes/source/` are staged.

@@ -29,17 +29,19 @@ Place raw private inputs **only** inside these Git-ignored local directories:
 | `data/profile/company_lists/` | Local private target-company notes (`target_companies.private.md` / `target_companies.md`) | Ignored |
 | `data/profile/email_summaries/` | User-reviewed summaries extracted from recruiter or networking emails (never raw unreviewed email threads) | Ignored |
 
-`.gitignore` blocks `data/profile/*` (except `data/profile/.gitkeep`), the four explicit subdirectories above, `*.private.md`, `*.local.md`, `*.docx` (except `resumes/source/*Master_Resume.docx`), `*.pdf`, `*.xlsx`, `*.csv`, `*.eml`, and `*.msg`.
+`.gitignore` blocks `data/profile/*` (except `data/profile/.gitkeep`), the four explicit subdirectories above, `*.private.md`, `*.local.md`, `*.docx`, `*.pdf`, `*.xlsx`, `*.csv`, `*.eml`, and `*.msg`.
 
 ## Committed Public-Safe vs. Ignored Private Boundary
 
+This repository is public, so the owner files below live in a separate private workspace folder (`CAREER_INTEL_WORKSPACE` or `--root`) and are never committed here. Root-level `PROFILE.md`, `profile.yaml`, `config/`, `data/`, `reports/` and `resumes/` are ignored. "Reviewed" means the contents are curated and safe to reuse in generated documents, not that the file belongs in this repository.
+
 | File / Path | Classification | Allowed Contents |
 |---|---|---|
-| `PROFILE.md` | Committed public-safe | Generic domain strengths, work-style/commute preferences, baseline target tiers, clearance disclaimer |
-| `resumes/source/MASTER_RESUME.md` | Committed public-safe | Human-reviewed, public-safe career summary and generic evidence bullets |
-| `config/qualification_evidence.yaml` | Committed public-safe | Curated requirement-matching catalog grounded in public-safe anchors |
-| `config/resume_angles.yaml` | Committed public-safe | Positioning headlines, summaries, and generic themes |
-| `config/target_companies.yaml` | Committed public-safe | Target company categories and public aliases only (no personal rationale or contacts) |
+| `PROFILE.md` | Reviewed, private workspace | Generic domain strengths, work-style/commute preferences, baseline target tiers, clearance disclaimer |
+| `resumes/source/MASTER_RESUME.md` | Reviewed, private workspace | Human-reviewed, public-safe career summary and generic evidence bullets |
+| `config/qualification_evidence.yaml` | Reviewed, private workspace | Curated requirement-matching catalog grounded in public-safe anchors |
+| `config/resume_angles.yaml` | Reviewed, private workspace | Positioning headlines, summaries, and generic themes |
+| `config/target_companies.yaml` | Reviewed, private workspace | Target company categories and public aliases only (no personal rationale or contacts) |
 | `templates/private_intake/*.template.md` | Committed public-safe | Fake-data-only structural templates for local intake outputs |
 | `data/profile/private/*.private.md` | Ignored local private | Private preferences, recruiter contacts, career signals, negotiation context |
 | `data/profile/company_lists/target_companies.private.md` | Ignored local private | Personal employer notes, network ties, conflict flags |
