@@ -51,7 +51,7 @@ The private inventory lives at `data/profile/private/resume_inventory.private.md
 
 Before adding any new resume source to your workspace:
 
-1. Run `git status --short --ignored data/profile resumes reports`.
-2. Confirm only intentional files under `resumes/source/` are staged.
-3. Confirm `resumes/tailored/*`, `data/profile/private/*`, and generated reports remain ignored.
-4. Run `python -m pytest --basetemp .pytest_tmp`.
+1. Confirm the file is inside your private workspace folder, not this repository.
+2. Keep only intentional master sources under `resumes/source/`; leave drafts in `resumes/tailored/` and private notes in `data/profile/private/`.
+3. If you back the workspace up with its own private Git repository, run `git status --short --ignored` there and check what is staged.
+4. In this repository, run `git status` and confirm that no personal files appear.
