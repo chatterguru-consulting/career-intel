@@ -23,6 +23,17 @@ Use only:
 
 Do not ingest proprietary employer documents, CUI, ITAR/EAR-controlled material, classified information, employer code, screenshots, internal tools, or non-public customer information. See `IP_BOUNDARY.md`.
 
+## Keep Personal Data Out of This Repository
+
+This repository is public and holds product code only. Keep your own `PROFILE.md`, `config/`, `data/`, `resumes/` and `reports/` in a separate private folder, and point the app at it:
+
+```powershell
+$env:CAREER_INTEL_WORKSPACE = "<your private workspace folder>"
+python -m career_intel.ui
+```
+
+`--root "<folder>"` does the same for a single run. Git ignores root-level copies of those paths here as a backstop. Where the layout and commands below mention `config/`, `data/`, `resumes/` or `reports/`, they mean paths inside your workspace.
+
 ## Repository Layout
 
 ```text

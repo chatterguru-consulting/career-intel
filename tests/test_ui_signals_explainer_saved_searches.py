@@ -102,10 +102,12 @@ def test_opportunities_renders_signals_pay_transparency_explainer_and_saved_sear
     assert len(visit_state.seen_items) >= 2
 
     # Save a named search via confirmation form -> persists saved_searches.json.
+    # Fill the whole form before submitting, as a browser does: newer Streamlit
+    # AppTest drops form values when the script reruns without a submit.
     name_input = next(t for t in at.text_input if t.label == "Saved search name")
-    name_input.set_value("Remote Python").run()
+    name_input.set_value("Remote Python")
     confirm_save = next(c for c in at.checkbox if "saving this search" in c.label)
-    confirm_save.check().run()
+    confirm_save.check()
     save_btn = next(b for b in at.button if b.label == "Save search")
     save_btn.click().run()
     assert not at.exception

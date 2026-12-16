@@ -17,7 +17,6 @@ dist/
 *.csv
 *.eml
 *.msg
-!resumes/source/*Master_Resume.docx
 
 # Generated reports stay local unless explicitly curated.
 reports/*.md
@@ -58,3 +57,12 @@ resumes/tailored/*
 
 # Workspaces created by the setup wizard hold personal job-search data.
 workspaces/
+
+# This repository is public. Owner files belong in a separate private workspace
+# (CAREER_INTEL_WORKSPACE or --root), so root-level copies are never committed.
+/PROFILE.md
+/profile.yaml
+/config/
+/data/
+/reports/
+/resumes/

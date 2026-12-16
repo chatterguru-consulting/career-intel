@@ -69,6 +69,14 @@ def test_private_intake_templates_exist_and_contain_fake_data_only():
         "data/profile/linkedin_export.csv",
         "notes/anything.private.md",
         "notes/anything.local.md",
+        # Owner files live in a separate private workspace, never in this public repo.
+        "PROFILE.md",
+        "profile.yaml",
+        "config/scoring.yaml",
+        "data/raw/job_posts/capture.txt",
+        "reports/weekly_report.txt",
+        "resumes/source/MASTER_RESUME.md",
+        "resumes/source/Example_Master_Resume.docx",
     ],
 )
 def test_gitignore_blocks_private_intake_paths(sample_path):
