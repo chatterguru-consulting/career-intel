@@ -44,7 +44,7 @@ def _write_accepted_candidate(
         source_policy="approved_structured_public",
         title=title,
         company=company,
-        location="Rockville, Maryland",
+        location="Oakridge, Maryland",
         work_model="Hybrid",
         opportunity_type="W-2 job",
         short_excerpt="Fake public-safe radar role.",

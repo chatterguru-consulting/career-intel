@@ -45,7 +45,7 @@ The active preview also remains in Streamlit session memory. The opportunity wor
 - fetched and normalized counts
 - potential-new records that are not currently represented locally
 - already-known records matched through local queue/raw-capture duplicate keys or another identity already encountered in the same preview
-- a default **DMV + Remote** location view, plus Remote only, DMV only, DMV + Remote + unclear, and All locations
+- a default **Local + Remote** location view (labelled with your region's name once set), plus Remote only, Local only, Local + Remote + unclear, and All locations
 - minimum posted annual ceiling, known-annual-pay, fit-band, maximum-required-evidence-gap, and title/company/skill filters
 - a compact decision table with title, company, location, work model, annual pay, fit, required review, listing confidence, and source
 - bounded public posting details, safe source links, warnings, and controlled errors for the selected opportunity
@@ -54,7 +54,7 @@ The active preview also remains in Streamlit session memory. The opportunity wor
 - raw posted compensation plus conservative annual and hourly normalized ranges, bonus/equity indicators, and ambiguity warnings
 - explicit required/preferred statements with conservative public-safe resume anchors, evidence states, and cautions
 
-Explicit remote work and DMV-local locations are eligible in the default view. Clearly non-DMV on-site/hybrid locations are excluded until **All locations** is selected. Blank, unknown, nationwide, broad state-only, and multi-location values remain unclear instead of being treated as local. Location text containing the word remote is not enough: the normalized work model must explicitly be remote.
+Explicit remote work and locations in your configured region are eligible in the default view. Clearly non-local on-site/hybrid locations are excluded until **All locations** is selected. Blank, unknown, nationwide, broad state-only, and multi-location values remain unclear instead of being treated as local. Until a region is configured, every on-site location is unclear and the default view includes them. Location text containing the word remote is not enough: the normalized work model must explicitly be remote.
 
 Potential-new records are ordered by the existing discovery-relevance model, then stable company, title, and candidate-ID tie-breakers. That **Best fit** quick view remains the default. The other focused views are **Highest annual pay**, **Highest pay + fewer evidence gaps**, and **Fewest required-evidence gaps**. Unknown annual pay stays unknown and is excluded only by an explicit positive pay threshold or known-pay filter. Missing qualification analysis or zero extracted required statements also stays unknown and is excluded when a maximum evidence-gap filter is active. Find Jobs does not introduce another fit model or change final opportunity scoring.
 
@@ -154,7 +154,7 @@ python -m career_intel.ui
 
 `src/career_intel/discovery_last_good.py` validates and atomically replaces ignored per-source normalized preview files. It binds every file to the approved company, provider, and source identifier; rejects malformed, oversized, mismatched, duplicate, or symlinked state; and never reads or writes weekly change-detection baselines.
 
-`src/career_intel/discovery_workspace.py` is the framework-independent, read-only Find Jobs filter layer. It classifies explicit remote, DMV-local, unclear, and clearly distant locations; applies disposition, pay, fit-band, qualification-gap, and text filters; and delegates ordering to the existing preview sort implementation. It does not mutate candidates, make network requests, or reinterpret unknown pay or evidence as zero.
+`src/career_intel/discovery_workspace.py` is the framework-independent, read-only Find Jobs filter layer. It classifies explicit remote, local, unclear, and clearly distant locations; applies disposition, pay, fit-band, qualification-gap, and text filters; and delegates ordering to the existing preview sort implementation. It does not mutate candidates, make network requests, or reinterpret unknown pay or evidence as zero.
 
 `src/career_intel/official_job_intake.py` is the framework-independent no-network boundary for Add Official Job. It validates and canonicalizes the supplied official URL, normalizes bounded public fields and content, creates stable manual-public provenance, checks existing duplicate state, and delegates only read-only analysis to the shared preview service. It never imports or calls an adapter transport.
 

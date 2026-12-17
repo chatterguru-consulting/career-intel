@@ -2,7 +2,7 @@
 
 Title: Senior Radar Systems Engineer
 Company: Example Defense Systems
-Location: Germantown, Maryland
+Location: Oakridge, Example State
 Remote: Hybrid
 Salary: $240,000 - $280,000
 Clearance: Secret

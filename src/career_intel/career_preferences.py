@@ -47,44 +47,14 @@ DEFAULT_CAREER_PREFERENCES: Dict[str, Any] = {
         "business_local_onsite": 85,
         "business_moderate_onsite": 70,
     },
+    # No built-in places: commute zones come from the workspace's profile or config.
     "locations": {
-        "very_short": ["Rockville", "Germantown"],
-        "nearby": [
-            "Bethesda",
-            "North Bethesda",
-            "Potomac",
-            "Gaithersburg",
-            "Derwood",
-            "Kensington",
-            "Silver Spring",
-            "Montgomery County",
-        ],
-        "moderate": [
-            "Washington DC",
-            "District of Columbia",
-            "Columbia",
-            "Laurel",
-            "Fulton",
-            "Maple Lawn",
-            "Arlington",
-            "Alexandria",
-            "Fairfax",
-            "Reston",
-            "Herndon",
-            "Chantilly",
-            "McLean",
-            "Tysons",
-            "Northern Virginia",
-        ],
-        "long": ["Baltimore", "Annapolis", "Frederick"],
-        "broad_region": ["Maryland", "Virginia"],
-        "distant_us": [
-            "San Francisco",
-            "San Francisco Bay Area",
-            "Bay Area",
-            "Seattle",
-            "Colorado Springs",
-        ],
+        "very_short": [],
+        "nearby": [],
+        "moderate": [],
+        "long": [],
+        "broad_region": [],
+        "distant_us": [],
     },
     "relocation_required_signals": [
         "relocation required",
@@ -248,7 +218,7 @@ def evaluate_commute_lifestyle(
     distant_matched = _distant_location(_location_text(opportunity), cfg)
     if commute_tier == "unknown" and distant_matched and work_model in {"hybrid", "onsite"}:
         reasons = ["Distant hybrid/onsite location implies relocation or exceptional travel review."]
-        notes.append("Clearly nonlocal hybrid/onsite role for a Maryland-based user; review only for exceptional upside.")
+        notes.append("Clearly nonlocal hybrid/onsite role for your configured home area; review only for exceptional upside.")
         return _result(
             cfg,
             _score_key("distant", work_model),
@@ -377,14 +347,23 @@ def _result(
         matched_location_signals=matched,
         reasons=_unique(reasons),
         human_review_notes=_unique(notes),
+        broad_location_only=_only_broad_matches(cfg, matched),
     )
+
+
+def _only_broad_matches(cfg: Mapping[str, Any], matched: List[str]) -> bool:
+    locations = cfg.get("locations", {})
+    if not matched or not isinstance(locations, Mapping):
+        return False
+    broad = {term.casefold() for term in _list_value(locations.get("broad_region"))}
+    return all(term.casefold() in broad for term in matched)
 
 
 def _personal_reason(commute_tier: str, work_model: str) -> str:
     if commute_tier == "very_short":
         return "Very short commute supports quality of life and meaningful in-person collaboration."
     if commute_tier == "nearby":
-        return "Nearby Montgomery County location is a strong lifestyle fit."
+        return "Nearby location is a strong lifestyle fit."
     if commute_tier == "moderate" and work_model == "hybrid":
         return "Hybrid schedule partially offsets a moderate commute."
     if commute_tier == "moderate":

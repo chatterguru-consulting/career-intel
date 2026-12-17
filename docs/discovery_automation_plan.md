@@ -13,7 +13,7 @@ Status note: Issue #21 implements the first narrow live source after this plan: 
 
 Priority domains include systems engineering, radar, RF, EW, SATCOM, communications, sensors, command and control, tracking, modeling and simulation, technical prototyping, MBSE, defense technology, space/SDA, and technical leadership or Chief Engineer roles.
 
-Geographic priorities include Rockville, Germantown, nearby Montgomery County, broader DMV, reasonable hybrid commute options, strong remote roles, and exceptional out-of-area opportunities that justify human review.
+Geographic priorities include the user's configured home area, the surrounding region, reasonable hybrid commute options, strong remote roles, and exceptional out-of-area opportunities that justify human review.
 
 ## Non-Goals
 
@@ -546,8 +546,8 @@ The five-opportunity manual pilot exposed correctness issues that should be hand
 2. Target-company false positives: `Intel Systems` at Anduril must not match Intel Corporation, and mentions of Microsoft Office must not match Microsoft as the employer.
 3. Strategic score saturation: all five pilot jobs receiving strategic score 100 makes the dimension non-discriminating.
 4. Compensation range optimism: a broad range such as `$150K-$300K` should not automatically equal a high-floor range such as `$254K-$336K`.
-5. Distant hybrid/relocation: San Francisco Bay Area hybrid should not receive neutral commute treatment for a Maryland-based user.
-6. Local geography: Fulton, Maryland needs a meaningful commute tier rather than generic unknown Maryland.
+5. Distant hybrid/relocation: San Francisco Bay Area hybrid should not receive neutral commute treatment for a user based in another region.
+6. Local geography: a town within the user's region needs a meaningful commute tier rather than a generic unknown-state result.
 7. Responsibilities vs qualifications: terms in candidate requirements should not necessarily outweigh actual day-to-day responsibilities.
 8. Hard qualification gaps: recent SAP experience and similar hard requirements should be distinguishable from generic clearance leverage.
 
@@ -559,7 +559,7 @@ Do not fix all of these in Issue #6. Create a focused follow-up calibration issu
 
 Goal: Fix obvious scoring false positives and non-discriminating dimensions found in the first manual pilot.
 
-Scope: Clearance negation, target-company false positives, strategic score saturation, broad compensation range handling, distant hybrid treatment, Fulton/Maryland commute tiering, responsibilities vs qualifications, and hard qualification gaps.
+Scope: Clearance negation, target-company false positives, strategic score saturation, broad compensation range handling, distant hybrid treatment, regional commute tiering, responsibilities vs qualifications, and hard qualification gaps.
 
 Non-goals: Broad weight tuning, live discovery, new source adapters, or final application automation.
 

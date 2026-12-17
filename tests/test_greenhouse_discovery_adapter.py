@@ -591,7 +591,7 @@ def test_greenhouse_large_index_prioritizes_hints_and_bounds_detail_requests():
         _posting(
             "radar-local",
             title="Principal Radar Engineer",
-            location={"name": "Rockville, Maryland"},
+            location={"name": "Oakridge, Maryland"},
             metadata=[],
         ),
         _posting(
@@ -648,7 +648,7 @@ def test_greenhouse_preselection_balances_domain_and_dmv_location_only_matches()
     both = _posting(
         "radar-local",
         title="Principal Radar Engineer",
-        location={"name": "Rockville, Maryland"},
+        location={"name": "Oakridge, Maryland"},
         metadata=[],
     )
     domain_only = _posting(

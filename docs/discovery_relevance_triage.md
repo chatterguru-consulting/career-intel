@@ -51,8 +51,8 @@ Positive signals include radar, RF, EW, SATCOM, SDA, DSP, sensors, tracking, mod
 
 Location and work-model handling reuses the public-safe career preference tiers where practical:
 
-- Rockville and Germantown are strongest local signals.
-- Nearby Montgomery County and reasonable DMV hybrid roles receive positive review priority.
+- Configured home towns are the strongest local signals.
+- Nearby and reasonable regional hybrid roles receive positive review priority.
 - Strong remote roles receive positive review priority.
 - Distant non-remote roles are not hidden when the technical/leadership signal is exceptional; they usually become stretch matches.
 - Foreign onsite or foreign hybrid nontechnical roles are normally low priority.
@@ -113,7 +113,7 @@ Rank | Band | Relevance | Candidate ID | Company | Title | Location | Work Model
 
 The `Why` column is derived from structured signals, for example:
 
-- `radar + principal seniority + Rockville/Germantown area`
+- `radar + principal seniority + home-area commute`
 - `rf/ew + remote work + target-company source`
 - `chief/technical leadership; distant onsite: California`
 - `foreign onsite: Finland; generic business-development/sales signal`

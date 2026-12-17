@@ -656,13 +656,13 @@ def _location_assessment(candidate, commute, cfg: Mapping[str, Any], *, work_mod
     if work_model == "remote":
         return "remote work", float(weights["remote"]), location_signals
     if commute.commute_tier == "very_short":
-        return "Rockville/Germantown area", float(weights["very_short"]), location_signals
+        return "home-area commute", float(weights["very_short"]), location_signals
     if commute.commute_tier == "nearby":
-        return "nearby Montgomery County", float(weights["nearby"]), location_signals
+        return "nearby commute", float(weights["nearby"]), location_signals
     if commute.commute_tier == "moderate" and work_model == "hybrid":
-        return "reasonable DMV hybrid", float(weights["moderate_hybrid"]), location_signals
+        return "reasonable hybrid commute", float(weights["moderate_hybrid"]), location_signals
     if commute.commute_tier == "moderate":
-        return "DMV regional location", float(weights["moderate_onsite"]), location_signals
+        return "regional commute", float(weights["moderate_onsite"]), location_signals
     if not candidate.location.strip():
         return "location unclear", float(weights["unknown_location"]), []
     return "", float(weights["unknown_location"]), location_signals

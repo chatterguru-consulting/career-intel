@@ -217,7 +217,7 @@ def _render_add_official_job(root: Path) -> None:
         with left:
             location = st.text_input(
                 "Public location (optional)",
-                placeholder="Reston, Virginia",
+                placeholder="City, State",
             )
         with right:
             compensation = st.text_input(
@@ -397,9 +397,13 @@ def _render_discovery_opportunity_workspace(
 
     geo_labels = geography_view_labels(region_label)
     first, second, third, fourth = st.columns(4)
-    default_geography = (
-        "all" if result.preview_kind == "manual_official_url" else "local_remote"
-    )
+    if result.preview_kind == "manual_official_url":
+        default_geography = "all"
+    elif active_geography is None:
+        # Without a configured region every on-site job is "unclear", so show those.
+        default_geography = "local_remote_unclear"
+    else:
+        default_geography = "local_remote"
     with first:
         geography_view = st.selectbox(
             "Location",
@@ -410,7 +414,8 @@ def _render_discovery_opportunity_workspace(
             help=(
                 "The default keeps explicit remote jobs and local jobs matching "
                 "your active workspace profile. Unclear and clearly distant "
-                "on-site/hybrid locations stay hidden."
+                "on-site/hybrid locations stay hidden. Until you set a region, "
+                "unclear locations are shown too."
             ),
         )
     with second:

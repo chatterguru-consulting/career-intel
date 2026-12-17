@@ -62,7 +62,7 @@ max(40, max_results * 4)
 
 up to the configured page boundary.
 
-Index records matching both approved domain and DMV/remote hints are selected first. Domain-only and location-only records are interleaved next, followed by provider-ordered fallback records. Hints improve bounded recall; they do not exclude unmatched jobs, assign a fit score, or decide whether the user is qualified.
+Index records matching both approved domain and location/remote hints are selected first. Domain-only and location-only records are interleaved next, followed by provider-ordered fallback records. Hints improve bounded recall; they do not exclude unmatched jobs, assign a fit score, or decide whether the user is qualified.
 
 The adapter then retrieves no more than `max_results` public details sequentially. An individual detail failure remains isolated, produces a concise warning, and makes coverage incomplete without discarding other valid candidates.
 

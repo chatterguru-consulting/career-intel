@@ -33,7 +33,7 @@ def _candidate(
         source_policy="approved_structured_public",
         title="Principal Radar Systems Engineer",
         company="Example Defense",
-        location="Rockville, Maryland",
+        location="Oakridge, Maryland",
         work_model="Hybrid",
         opportunity_type="W-2 job",
         short_excerpt=content,

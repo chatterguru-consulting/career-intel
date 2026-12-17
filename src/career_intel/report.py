@@ -367,12 +367,10 @@ def _best_regional(items: Sequence[ScoredOpportunity]) -> str:
 
 
 def _has_specific_regional_signal(item: ScoredOpportunity) -> bool:
-    broad_only = {"maryland", "virginia"}
-    signals = {signal.lower() for signal in item.commute_preference.matched_location_signals}
-    specific_signals = signals - broad_only
-    if not specific_signals:
+    preference = item.commute_preference
+    if not preference.matched_location_signals or preference.broad_location_only:
         return False
-    return item.commute_preference.commute_tier in {"remote", "very_short", "nearby", "moderate"}
+    return preference.commute_tier in {"remote", "very_short", "nearby", "moderate"}
 
 
 def _best_by_dimension(items: Sequence[ScoredOpportunity], dimension: str) -> str:
