@@ -16,7 +16,11 @@ from typing import Any, Mapping, Sequence
 
 import yaml
 
-from .career_preferences import load_career_preferences_config
+from .career_preferences import (
+    CareerPreferencesConfigError,
+    load_career_preferences_config,
+    load_career_preferences_for_workspace,
+)
 from .company_sources import CompanyCareerSource, CompanySourceRegistryError, load_company_career_source_registry
 from .discovery import DiscoveryCandidate, DiscoveryQueue, candidate_to_dict
 from .models import Opportunity
@@ -26,9 +30,13 @@ from .text_helpers import (
     alnum_words as _norm,
     list_value as _list_value,
 )
-from .workspace_profile import WorkspaceProfile, load_workspace_profile
+from .workspace_profile import WorkspaceProfile, WorkspaceProfileError, find_profile_yaml, load_workspace_profile
 
 
+SHORTLIST_REVIEW_NOTE = (
+    "Review gaps: verify remote geography, work authorization, years of experience and skills "
+    "before assuming eligibility."
+)
 REVIEW_BANDS = ["strong_match", "possible_match", "stretch_match", "insufficient_data", "low_priority"]
 DISPLAY_BANDS = {"strong_match", "possible_match", "stretch_match", "insufficient_data"}
 
@@ -204,8 +212,9 @@ def load_discovery_relevance_for_workspace(
         overrides = None
         if rel_path.is_file():
             raw = safe_load_yaml(rel_path.read_text(encoding="utf-8"))
-            if isinstance(raw, Mapping):
-                overrides = dict(raw)
+            if raw is not None and not isinstance(raw, Mapping):
+                raise DiscoveryRelevanceConfigError("Discovery relevance config must be a YAML mapping.")
+            overrides = raw
         return discovery_relevance_config_from_profile(
             resolved_profile, base_config=overrides
         )
@@ -311,6 +320,18 @@ def build_discovery_shortlist(
     config: Mapping[str, Any] | None = None,
 ) -> DiscoveryShortlistResult:
     root = Path(root)
+    # Keep historical defaults for unprofiled CLI workspaces.
+    if find_profile_yaml(root) is not None:
+        try:
+            profile = load_workspace_profile(root)
+            career_preferences = load_career_preferences_for_workspace(root, profile)
+            if not isinstance(config, MergedRelevanceConfig):
+                active = load_discovery_relevance_for_workspace(root, profile)
+                config = _deep_merge(active, config) if config is not None else active
+        except (CareerPreferencesConfigError, WorkspaceProfileError, yaml.YAMLError, OSError) as exc:
+            raise DiscoveryRelevanceConfigError(f"Invalid workspace configuration: {exc}") from exc
+    else:
+        career_preferences = load_career_preferences_config(root / "config" / "career_preferences.yaml")
     if config is None:
         cfg = load_discovery_relevance_config(root / "config" / "discovery_relevance.yaml")
     else:
@@ -322,7 +343,6 @@ def build_discovery_shortlist(
 
     queue = DiscoveryQueue(root)
     candidates = _inbox_candidates(queue)
-    career_preferences = load_career_preferences_config(root / "config" / "career_preferences.yaml")
     registry = _load_optional_company_registry(root)
     results = [
         triage_discovery_candidate(
@@ -504,6 +524,7 @@ def render_discovery_shortlist_markdown(
         f"Generated: {generated.isoformat().replace('+00:00', 'Z')}",
         "",
         "This is discovery triage for human review. It is not the final opportunity score.",
+        SHORTLIST_REVIEW_NOTE,
         "",
         "## Summary",
         "",

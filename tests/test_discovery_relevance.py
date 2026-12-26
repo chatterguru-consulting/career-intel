@@ -494,3 +494,81 @@ def test_discovery_relevance_config_validation_is_controlled():
         triage_discovery_candidate(_candidate(), config=invalid_limit)
     with pytest.raises(DiscoveryRelevanceConfigError, match="thresholds must descend"):
         triage_discovery_candidate(_candidate(), config=invalid_thresholds)
+
+
+def test_remote_engineering_shortlist_uses_private_profile(tmp_path, capsys):
+    from shutil import copytree
+
+    example = Path(__file__).resolve().parents[1] / "examples" / "remote_engineering"
+    root = copytree(example, tmp_path / "private")
+    queue = DiscoveryQueue(root)
+    titles = [
+        "Mechanical Design Engineer", "CAD Application Support Engineer",
+        "Industrial Engineer", "Logistics Engineer", "Marketing Specialist",
+    ]
+    for index, title in enumerate(titles):
+        url = f"https://jobs.example/fixture-{index}"
+        _add(
+            queue, source_external_id=f"fixture-{index}", canonical_source_url=url,
+            lead_source_url=url, title=title, company="Fictional Fixtures",
+            location="Remote - Canada only", work_model="Remote",
+            compensation_text="", clearance_text="", short_excerpt=title,
+            public_content="Local work authorization and two years of experience required.",
+        )
+
+    assert main(["discovery", "--root", str(root), "shortlist"]) == 0
+    output = capsys.readouterr().out
+    assert all(output.index(title) < output.index(titles[-1]) for title in titles[:-1])
+    assert "target/roles" in output
+    assert "Canada only" in output
+    assert "work authorization" in output
+    assert "years of experience and skills" in output
+
+
+def test_shortlist_reports_invalid_profile(tmp_path, capsys):
+    (tmp_path / "profile.yaml").write_text('schema_version: "999"\n', encoding="utf-8")
+    assert main(["discovery", "--root", str(tmp_path), "shortlist"]) == 2
+    assert "schema_version" in capsys.readouterr().err
+
+
+@pytest.fixture
+def engineering_workspace(tmp_path):
+    from shutil import copytree
+
+    example = Path(__file__).resolve().parents[1] / "examples" / "remote_engineering"
+    return copytree(example, tmp_path / "engineering")
+
+
+def test_shortlist_invalid_remote_scores(engineering_workspace, capsys):
+    prefs = engineering_workspace / "config" / "career_preferences.yaml"
+    prefs.write_text("scores: not_a_dict\n", encoding="utf-8")
+    assert main(["discovery", "--root", str(engineering_workspace), "shortlist"]) == 2
+    error = capsys.readouterr().err
+    assert "scores must be a mapping" in error
+    assert "Traceback" not in error
+
+
+@pytest.mark.parametrize("title", [
+    "Chief Engineer, Mechanical Design", "Technical Director",
+    "Remote Technical Recruiter", "Human Resources Coordinator",
+])
+def test_engineering_example_low_priority(engineering_workspace, title):
+    _add(
+        DiscoveryQueue(engineering_workspace), title=title, company="Fictional Fixtures",
+        location="Remote", work_model="Remote", compensation_text="", clearance_text="",
+        short_excerpt=title, public_content=title,
+    )
+    result = build_discovery_shortlist(engineering_workspace)
+    assert not result.displayed_results
+    assert "chief/technical leadership" not in result.results[0].reasons
+    assert "low-priority role family" in result.results[0].why
+
+
+def test_partial_override_keeps_engineering_profile(engineering_workspace):
+    fixture = Path(__file__).parent / "fixtures" / "fictional_cad_support.json"
+    assert main(["discovery", "--root", str(engineering_workspace), "import", str(fixture)]) == 0
+    baseline = build_discovery_shortlist(engineering_workspace)
+    result = build_discovery_shortlist(engineering_workspace, config={"default_limit": 5})
+    assert result.limit == 5
+    assert result.results == baseline.results
+    assert result.results[0].relevance == 57

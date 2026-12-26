@@ -33,6 +33,7 @@ from .discovery_feedback import (
     write_discovery_feedback_sample_report,
 )
 from .discovery_relevance import (
+    SHORTLIST_REVIEW_NOTE,
     DiscoveryRelevanceConfigError,
     build_discovery_shortlist,
     write_discovery_shortlist_report,
@@ -909,6 +910,7 @@ def _print_discovery_shortlist(result) -> None:
         )
     print("")
     print("Discovery relevance is triage for human review, not the final opportunity score.")
+    print(SHORTLIST_REVIEW_NOTE)
 
 
 def _print_discovery_feedback_record(record, include_notes: bool = False) -> None:
