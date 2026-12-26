@@ -34,6 +34,38 @@ python -m career_intel.ui
 
 `--root "<folder>"` does the same for a single run. Git ignores root-level copies of those paths here as a backstop. Where the layout and commands below mention `config/`, `data/`, `resumes/` or `reports/`, they mean paths inside your workspace.
 
+### Remote civilian engineering shortlist
+
+For early and mid-career mechanical design, CAD/CAE support, industrial engineering
+and logistics, start in a **new private folder outside the checkout**. From the
+repository root, run this PowerShell example in a Python environment with the CLI
+installed. The copy refuses to overwrite an existing workspace.
+
+```powershell
+$env:CAREER_INTEL_WORKSPACE = Join-Path $HOME "career-private-engineering"
+python -c "import os, shutil; shutil.copytree('examples/remote_engineering', os.environ['CAREER_INTEL_WORKSPACE'])"
+python -m career_intel.cli discovery import tests/fixtures/fictional_cad_support.json
+python -m career_intel.cli discovery shortlist
+```
+
+Skip the import for an empty inbox. The fictional CAD listing should show both
+a domain match and its Canada-only restriction. Edit the private `profile.yaml`
+to change role families and search terms. These are interests, not evidence of
+skills. The private `config/discovery_relevance.yaml` adjusts seniority and
+remote weights. Keep `domain_groups` unset there to use the profile's terms.
+
+**Review before accepting.** Remote preference boosts ranking but does not
+filter out on-site jobs or establish eligibility. Check the official posting
+for permitted countries and states, time zones, travel, work authorization and
+sponsorship. Leave unclear restrictions, years and software skills unresolved
+until verified. Defer mismatches or unknowns even for a strong match.
+
+The example enables no live sources. For a real search, use a fresh folder
+and import local JSON from official public postings only, or configure the
+[official source registry](docs/company_career_source_registry.md). Preview
+approved sources with `python -m career_intel.cli discovery scan-all` before
+adding `--write` to populate the private inbox. Rerun the shortlist after import.
+
 ## Repository Layout
 
 ```text

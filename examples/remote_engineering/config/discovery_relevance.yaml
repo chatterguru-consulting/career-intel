@@ -1,0 +1,25 @@
+# Keep the profile's domain groups. Prefer early and mid-career titles.
+junior_terms: [intern, internship]
+seniority_terms: [entry level, junior, associate, mid level, engineer ii]
+chief_or_director_terms: []
+low_priority_terms:
+  - senior
+  - staff
+  - principal
+  - director
+  - chief
+  - manager
+  - lead
+  - recruiter
+  - talent acquisition
+  - human resources
+  - HR
+  - finance
+  - accounting
+  - legal
+  - facilities
+  - office manager
+  - administrative
+business_development_terms: []
+weights:
+  remote: 24

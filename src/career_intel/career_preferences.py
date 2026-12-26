@@ -114,6 +114,10 @@ def neutral_career_preferences_config() -> MergedCareerPreferences:
     return MergedCareerPreferences(copy.deepcopy(NEUTRAL_CAREER_PREFERENCES))
 
 
+class CareerPreferencesConfigError(ValueError):
+    """Invalid workspace career preferences."""
+
+
 def career_preferences_from_profile(
     profile: WorkspaceProfile,
     *,
@@ -123,6 +127,8 @@ def career_preferences_from_profile(
     config = copy.deepcopy(NEUTRAL_CAREER_PREFERENCES)
     if base_config:
         config = _deep_merge(config, dict(base_config))
+    if not isinstance(config["scores"], Mapping):
+        raise CareerPreferencesConfigError("career_preferences.yaml scores must be a mapping.")
     config["locations"] = profile.to_career_preferences_locations()
     if profile.geography.relocation_required_signals:
         config["relocation_required_signals"] = list(
